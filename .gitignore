@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (only needed for the optional PDF export)
+node_modules/
+.cache/
+package-lock.json
+
+# Build output that is not committed
+export/
+*.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local tooling
+.claude/launch.json
+
+# Never commit these
+*.csv.bak
+scratch/
+private/

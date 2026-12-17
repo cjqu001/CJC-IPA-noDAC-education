@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Receptor fatigue, carbohydrate and the GH secretagogues</title>
+<meta name="description" content="Evidence review of receptor desensitisation and carbohydrate effects for modified GRF(1-29) without DAC and ipamorelin. Not a dosing guide.">
+<meta name="author" content="Christian Joel Quinones, MD">
+<style>
+/* ===========================================================
+   FIXED 16:9 STAGE — slides are authored at 1920x1080 and the
+   whole stage is scaled to fit. Adapted from the approach in
+   robbertvanempel/slides (MIT); no code copied verbatim.
+   =========================================================== */
+:root{
+  --ink:#111111; --mid:#6b6b6b; --rule:#d8d8d8; --red:#ff3300;
+  --paper:#ffffff; --wash:#f2f2f0; --green:#1f7a4d; --amber:#b07500;
+  --sans: "Helvetica Neue", Helvetica, Arial, "Segoe UI", system-ui, sans-serif;
+  --stage-bg:#1b1b1b; --slide-bg:#ffffff;
+}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--stage-bg);
+  font-family:var(--sans);-webkit-text-size-adjust:100%;}
+.deck-viewport{position:fixed;inset:0;overflow:hidden;background:var(--stage-bg);}
+.deck-stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;
+  transform-origin:0 0;background:var(--slide-bg);}
+.slide{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;display:block;
+  visibility:hidden;opacity:0;pointer-events:none;background:var(--slide-bg);color:var(--ink);}
+.slide.active{visibility:visible;opacity:1;pointer-events:auto;z-index:1;}
+img,video,canvas,svg{max-width:100%;max-height:100%;}
+
+/* ---- Swiss Modern grid ---- */
+.slide::before{content:"";position:absolute;left:112px;right:112px;top:0;height:0;}
+.pad{position:absolute;left:112px;top:72px;right:112px;bottom:76px;}
+.kicker{font-size:19px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--mid);}
+.rule{height:5px;background:var(--red);margin:16px 0 0;width:148px;}
+h1.sl{font-size:60px;line-height:1.06;font-weight:800;letter-spacing:-.02em;margin:26px 0 0;
+  max-width:1560px;}
+h1.sl.small{font-size:50px;}
+.claim{font-size:26px;line-height:1.34;font-weight:600;color:var(--ink);margin:22px 0 0;
+  max-width:1520px;border-left:5px solid var(--red);padding-left:20px;}
+.content{margin-top:30px;font-size:21px;line-height:1.5;}
+.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+h3{font-size:21px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  margin:0 0 12px;color:var(--ink);}
+h3+h3,.content h3:not(:first-child){margin-top:26px;}
+ul.tight,ol.qlist,ol.takehome{margin:0;padding-left:26px;}
+ul.tight li{margin-bottom:11px;}
+ol.qlist li{margin-bottom:15px;}
+ol.takehome{counter-reset:th;list-style:none;padding-left:0;}
+ol.takehome li{counter-increment:th;position:relative;padding-left:78px;margin-bottom:22px;
+  font-size:24px;line-height:1.42;}
+ol.takehome li::before{content:counter(th);position:absolute;left:0;top:-6px;font-size:46px;
+  font-weight:800;color:var(--red);line-height:1;}
+.fine{font-size:18px;line-height:1.45;color:var(--mid);margin-top:18px;}
+.callout{background:var(--wash);border-left:5px solid var(--ink);padding:20px 24px;margin-bottom:20px;}
+.callout.warn{background:#fff4f1;border-left-color:var(--red);}
+.callout-k{font-size:16px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--red);margin-bottom:8px;}
+.callout p{margin:0 0 10px;font-size:20px;line-height:1.46;}
+.callout p:last-child{margin-bottom:0;}
+table.grid{border-collapse:collapse;width:100%;font-size:20px;}
+table.grid.small{font-size:18px;}
+table.grid th{text-align:left;font-size:16px;font-weight:800;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mid);border-bottom:2.5px solid var(--ink);
+  padding:0 16px 10px 0;vertical-align:bottom;}
+table.grid td{border-bottom:1px solid var(--rule);padding:13px 16px 13px 0;
+  vertical-align:top;line-height:1.4;}
+table.grid tr.hot td{background:#fff4f1;}
+table.grid tr.hot td:first-child{box-shadow:inset 5px 0 0 var(--red);padding-left:16px;}
+.figwrap{margin:4px 0 0;}
+.figwrap svg{display:block;width:100%;height:auto;}
+.small-fig svg{max-height:398px;}
+.slide.dense .content{font-size:19px;}
+.slide.dense table.grid{font-size:18px;}
+.slide.dense table.grid.small{font-size:16.6px;}
+.slide.dense table.grid td{padding:10px 14px 10px 0;}
+.slide.dense ul.tight li{margin-bottom:9px;}
+.slide.dense .callout p{font-size:18.5px;}
+.slide.dense .fine{font-size:17px;margin-top:10px;}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;
+  background:var(--wash);padding:1px 6px;}
+a.refchip{display:inline-block;min-width:21px;height:21px;line-height:21px;text-align:center;
+  background:var(--ink);color:#fff;font-size:13px;font-weight:700;border-radius:11px;
+  text-decoration:none;padding:0 6px;margin:0 1px;vertical-align:1px;}
+a.refchip:hover{background:var(--red);}
+.r{white-space:nowrap;}
+
+/* ---- title slide ---- */
+.slide.title-slide .pad{top:120px;}
+.title-slide h1{font-size:84px;line-height:1.02;font-weight:800;letter-spacing:-.025em;
+  margin:0;max-width:1480px;}
+.title-slide .sub{font-size:28px;line-height:1.38;color:var(--mid);margin-top:30px;
+  max-width:1340px;}
+.title-meta{position:absolute;left:112px;bottom:116px;right:112px;display:flex;gap:64px;
+  border-top:2.5px solid var(--ink);padding-top:22px;}
+.title-meta div{font-size:19px;line-height:1.5;}
+.title-meta b{display:block;font-size:15px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--mid);font-weight:800;margin-bottom:5px;}
+.bigred{position:absolute;right:112px;top:120px;width:300px;height:300px;background:var(--red);}
+.title-slide .pad{z-index:2;}
+
+/* ---- bibliography slide ---- */
+.biblio-slide .pad{top:64px;bottom:64px;}
+.biblio{column-count:3;column-gap:40px;font-size:12.2px;line-height:1.33;margin-top:10px;}
+.biblio .b{break-inside:avoid;margin-bottom:6px;padding-left:28px;position:relative;}
+.biblio .b .n{position:absolute;left:0;top:0;font-weight:800;color:var(--red);font-size:12.5px;}
+.biblio a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule);}
+.biblio a:hover{color:var(--red);border-bottom-color:var(--red);}
+.biblio .lk{color:var(--mid);}
+.oa{background:var(--green);color:#fff;font-size:11px;font-weight:800;padding:1px 5px;
+  letter-spacing:.06em;text-transform:uppercase;}
+
+/* ---- badge + footer ---- */
+.badge{position:absolute;right:112px;top:72px;font-size:15px;font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;color:#fff;}
+.b-dh{background:#1f7a4d;} .b-ih{background:#4a7a1f;} .b-an{background:#b07500;}
+.b-ce{background:#7a5c1f;} .b-mx{background:#6b6b6b;} .b-sy{background:#111;}
+.b-df{background:#444;}
+.foot{position:absolute;left:112px;right:112px;bottom:34px;display:flex;
+  justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);
+  padding-top:12px;font-size:15px;color:var(--mid);letter-spacing:.04em;}
+.foot .sn{font-weight:800;color:var(--ink);}
+
+/* ---- chrome ---- */
+.deck-controls{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:1000;
+  display:flex;gap:8px;align-items:center;background:#000000cc;padding:7px 10px;
+  border-radius:999px;backdrop-filter:blur(6px);}
+.deck-controls button{all:unset;cursor:pointer;color:#fff;font-family:var(--sans);
+  font-size:14px;font-weight:700;padding:5px 11px;border-radius:999px;}
+.deck-controls button:hover{background:#ffffff26;}
+.deck-controls .count{color:#fff;font-size:14px;font-weight:700;padding:0 6px;}
+.deck-controls .count input{all:unset;width:34px;text-align:right;color:#fff;
+  border-bottom:1px solid #ffffff55;font-size:14px;font-weight:700;}
+.progress{position:fixed;left:0;top:0;height:3px;background:var(--red);z-index:1001;
+  transition:width .18s ease;}
+body.fs .deck-controls,body.fs .progress{display:none;}
+body.fs .deck-viewport{cursor:none;}
+.overlay{position:fixed;inset:0;background:#000000d9;z-index:2000;display:none;
+  color:#fff;font-size:15px;}
+.overlay.open{display:block;}
+.sheet{position:absolute;inset:4vh 6vw;background:#141414;border:1px solid #333;
+  display:flex;flex-direction:column;}
+.sheet header{display:flex;gap:10px;align-items:center;padding:14px 18px;
+  border-bottom:1px solid #333;}
+.sheet header h2{margin:0;font-size:15px;letter-spacing:.14em;text-transform:uppercase;
+  flex:1;font-weight:800;}
+.sheet .rows{overflow:auto;flex:1;}
+.srow{display:flex;gap:12px;align-items:center;padding:9px 18px;border-bottom:1px solid #232323;
+  cursor:pointer;}
+.srow:hover{background:#1e1e1e;}
+.srow.cur{background:#262626;}
+.srow .num{width:34px;color:#888;font-variant-numeric:tabular-nums;}
+.srow input[type=text]{all:unset;flex:1;color:#fff;border-bottom:1px solid transparent;}
+.srow input[type=text]:focus{border-bottom-color:#666;}
+.srow .tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#aaa;
+  border:1px solid #444;padding:1px 6px;}
+.sheet button{all:unset;cursor:pointer;padding:6px 12px;border:1px solid #444;font-size:13px;
+  font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+.sheet button:hover{background:#262626;}
+.sheet button.on{background:#fff;color:#111;border-color:#fff;}
+.notes{position:fixed;left:0;right:0;bottom:0;max-height:38vh;overflow:auto;
+  background:#111;color:#eee;padding:18px 26px 70px;z-index:900;display:none;
+  font-size:15px;line-height:1.55;border-top:3px solid var(--red);}
+.notes.open{display:block;}
+.notes h4{margin:0 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:#ff6a3d;}
+.help{max-width:620px;margin:12vh auto;background:#141414;border:1px solid #333;padding:26px 30px;}
+.help h2{margin:0 0 14px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;}
+.help dl{display:grid;grid-template-columns:120px 1fr;gap:7px 16px;margin:0;}
+.help dt{font-weight:700;color:#ff6a3d;}
+.help dd{margin:0;color:#ccc;}
+.utext{position:absolute;inset:0;background:#000;color:#fff;}
+
+/* ---- narrow portrait: the 16:9 stage scales below readable size ---- */
+.rotate{display:none;}
+@media (max-width:760px) and (orientation:portrait){
+  .rotate{display:flex;position:fixed;left:0;right:0;bottom:62px;z-index:1200;
+    justify-content:center;}
+  .rotate span{background:#000000e0;color:#fff;font-size:12px;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px;}
+  .deck-controls{bottom:12px;}
+}
+
+/* ---- print: one 16:9 slide per page ---- */
+@media print{
+  html,body{width:1920px;height:auto;overflow:visible;background:#fff;}
+  .deck-viewport{position:static;overflow:visible;background:#fff;}
+  .deck-stage{position:static;width:auto;height:auto;transform:none!important;background:none;}
+  .slide{position:relative;display:block!important;visibility:visible!important;opacity:1!important;
+    pointer-events:auto!important;width:1920px;height:1080px;break-after:page;page-break-after:always;}
+  .slide:last-child{break-after:auto;page-break-after:auto;}
+  .slide[hidden]{display:none!important;}
+  .deck-controls,.progress,.overlay,.notes,.rotate{display:none!important;}
+  a.refchip{background:#111!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  @page{size:1920px 1080px;margin:0;}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.2s!important;}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7"
+ orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7"
+ orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff3300"/></marker>
+<marker id="bar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8"
+ orient="auto"><rect x="4" y="0" width="2.5" height="10" fill="#ff3300"/></marker>
+</defs></svg>
+
+<div class="progress" id="prog"></div>
+<div class="rotate" aria-hidden="true"><span>Turn the phone sideways for a readable slide</span></div>
+<div class="deck-viewport" id="viewport">
+  <div class="deck-stage" id="stage">
+<section class="slide title-slide" data-slide-id="title" data-slide-index="0" data-title="Receptor fatigue, carbohydrate and the GH secretagogues" data-original-skipped="false" data-notes="Opening slide. State the two compounds by their pharmacological names, not their market names, and say up front that this is an evidence synthesis and not a dosing guide. The last literature search date is on the slide because every count in this deck is only true as of that date.">
+  <div class="bigred" aria-hidden="true"></div>
+  <div class="pad">
+    <div class="kicker">Evidence review &middot; evidence synthesis, not a dosing guide</div>
+    <div class="rule"></div>
+    <h1>Receptor fatigue, carbohydrate and the GH secretagogues</h1>
+    <p class="sub">Modified GRF(1-29) (sold as “CJC-1295 without DAC”) and ipamorelin: what the human literature does and does not establish</p>
+  </div>
+  <div class="title-meta">
+    <div><b>Prepared by</b>Christian Joel Quinones, MD</div>
+    <div><b>Last literature search</b>16 December 2026</div>
+    <div><b>Verified records</b>44, all checked against the published abstract</div>
+    <div><b>Free full text</b>3 of 44</div>
+    <div><b>Version</b>1.0</div>
+  </div>
+</section>
+<section class="slide" data-slide-id="relevance" data-slide-index="1" data-title="Patients ask about these two compounds. The literature barely covers them." data-original-skipped="false" data-notes="The point of this slide is the asymmetry. Ipamorelin has two human studies and modified GRF(1-29) without DAC has none. Everything downstream follows from that. If a listener takes one thing from the talk, it is that the confident numbers circulating about these compounds are borrowed from other molecules."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">01 / Why this review</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Patients ask about these two compounds. The literature barely covers them.</h1>
+    <p class="claim">Both compounds are widely self-administered, and the entire human evidence base for either molecule is two studies.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>What exists in humans</h3>
+    <ul class="tight">
+      <li><b>Ipamorelin:</b> one single-exposure PK/PD study in 40 healthy men <span class="r"><a class="refchip" href="#ref-23" data-ref="23" title="Gobburu JV 1999">23</a></span>, and one phase 2 trial in 114 post-operative patients that missed its endpoint <span class="r"><a class="refchip" href="#ref-42" data-ref="42" title="Beck DE 2014">42</a></span>.</li>
+      <li><b>Modified GRF(1-29) without DAC:</b> <b>no human study at all.</b> Not one pharmacokinetic study, not one GH time course, not one trial.</li>
+    </ul>
+    <h3>What gets cited instead</h3>
+    <ul class="tight">
+      <li>CJC-1295 <b>with</b> DAC, a different molecule with a 5.8&ndash;8.1 day half-life <span class="r"><a class="refchip" href="#ref-36" data-ref="36" title="Teichman SL 2006">36</a></span>.</li>
+      <li>Older GHRH-infusion physiology from the 1980s <span class="r"><a class="refchip" href="#ref-2" data-ref="2" title="Gelato MC 1985">2</a> <a class="refchip" href="#ref-6" data-ref="6" title="Vance ML 1986">6</a></span>.</li>
+      <li>Hexarelin and GHRP-6, which are different secretagogues <span class="r"><a class="refchip" href="#ref-13" data-ref="13" title="Maccario M 1995">13</a> <a class="refchip" href="#ref-20" data-ref="20" title="Rahim A 1998">20</a></span>.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="callout">
+      <div class="callout-k">The substitution problem</div>
+      <p>Every practical claim made for these two compounds &mdash; how often to inject, how long the receptor needs to recover, whether to fast first &mdash; is built from data on a <b>different molecule</b>, in a <b>different species</b>, or at a <b>different receptor</b>.</p>
+      <p>This review keeps those categories apart and reports what is left.</p>
+    </div>
+    <p class="fine">A 2026 narrative review in Frontiers in Endocrinology reaches the same conclusion and names both compounds among those most often self-administered <span class="r"><a class="refchip" href="#ref-44" data-ref="44" title="Dominikowski A 2026">44</a></span>.</p>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">02 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="nomenclature" data-slide-index="2" data-title="Four names, three molecules, one source of confusion" data-original-skipped="false" data-notes="Spend time here. The whole deck depends on the audience holding the DAC versus no-DAC distinction. The DAC is not a brand suffix; it is the maleimide group that makes the albumin bond, and that bond is the only reason the compound lasts days. Remove it and you have a peptide whose human kinetics nobody has published."><div class="badge b-df">Definitions</div>
+  <div class="pad">
+    <div class="kicker">02 / Nomenclature</div>
+    <div class="rule"></div>
+    <h1 class="sl">Four names, three molecules, one source of confusion</h1>
+    <p class="claim">“CJC-1295” names two different molecules in the literature and in the market. Mixing them up is the single commonest error in this field.</p>
+    <div class="content">
+<table class="grid">
+<thead><tr><th>What people say</th><th>What the molecule is</th><th>Human evidence</th></tr></thead>
+<tbody>
+<tr><td><b>CJC-1295 with DAC</b><br><span class="fine">CJC-1295, DAC:GRF</span></td>
+    <td>Tetrasubstituted hGRF(1-29) carrying an N&epsilon;-3-maleimidopropionamide lysine at the C terminus, which binds covalently to Cys34 of serum albumin <span class="r"><a class="refchip" href="#ref-32" data-ref="32" title="Jette L 2005">32</a></span></td>
+    <td>Two randomised placebo-controlled trials; half-life 5.8&ndash;8.1 days <span class="r"><a class="refchip" href="#ref-36" data-ref="36" title="Teichman SL 2006">36</a></span>, pulsatility preserved at one week <span class="r"><a class="refchip" href="#ref-34" data-ref="34" title="Ionescu M 2006">34</a></span></td></tr>
+<tr class="hot"><td><b>CJC-1295 without DAC</b><br><span class="fine">modified GRF(1-29), mod GRF, sermorelin-like</span></td>
+    <td>The same substituted GRF(1-29) backbone <b>without</b> the maleimide group, so it cannot bind albumin</td>
+    <td><b>None.</b> No PK study, no GH time course, no trial</td></tr>
+<tr><td><b>Sermorelin</b></td>
+    <td>Unmodified human GRF(1-29)NH<sub>2</sub></td>
+    <td>Trials exist in children and older adults with related analogues <span class="r"><a class="refchip" href="#ref-10" data-ref="10" title="Corpas E 1992">10</a> <a class="refchip" href="#ref-19" data-ref="19" title="Khorram O 1997">19</a></span></td></tr>
+<tr><td><b>Ipamorelin</b></td>
+    <td>Pentapeptide Aib-His-D-2-Nal-D-Phe-Lys-NH<sub>2</sub>, a GHSR agonist, not a GHRH analogue at all <span class="r"><a class="refchip" href="#ref-22" data-ref="22" title="Raun K 1998">22</a></span></td>
+    <td>One PK/PD study <span class="r"><a class="refchip" href="#ref-23" data-ref="23" title="Gobburu JV 1999">23</a></span> and one phase 2 trial <span class="r"><a class="refchip" href="#ref-42" data-ref="42" title="Beck DE 2014">42</a></span></td></tr>
+</tbody></table>
+<p class="fine">Analytical chemistry on seized product found an extra N-terminal glycine on modified GRF(1-29) and on ipamorelin <span class="r"><a class="refchip" href="#ref-43" data-ref="43" title="Gajda PM 2019">43</a></span>; a preparation sold as CJC-1295 was confirmed as a 29-residue peptide, that is, the no-DAC form <span class="r"><a class="refchip" href="#ref-39" data-ref="39" title="Henninge J 2010">39</a></span>. The name on the vial is not a chemical assay.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">03 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="questions" data-slide-index="3" data-title="Four questions, and the lines this review will not cross" data-original-skipped="false" data-notes="Say the words not a systematic review out loud. The searches are reproducible and logged, but there was no prospective protocol and no second screener, and calling it systematic would be a claim the work does not support."><div class="badge b-df">Method</div>
+  <div class="pad">
+    <div class="kicker">03 / Questions and boundaries</div>
+    <div class="rule"></div>
+    <h1 class="sl">Four questions, and the lines this review will not cross</h1>
+    
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>Review questions</h3>
+    <ol class="qlist">
+      <li><b>Receptor fatigability.</b> Do GHRHR and GHSR-1a desensitise, over what timescale, and does it reverse?</li>
+      <li><b>Compound identity and kinetics.</b> What is actually known about modified GRF(1-29) without DAC and about ipamorelin, as opposed to their relatives?</li>
+      <li><b>Carbohydrate and GH blunting.</b> What does an oral glucose load do to a stimulated GH response, and when?</li>
+      <li><b>Glycaemic index.</b> Is there any direct evidence linking GI to GH?</li>
+    </ol>
+  </div>
+  <div>
+    <h3>Boundaries</h3>
+    <ul class="tight">
+      <li>This is an <b>evidence synthesis, not a dosing guide</b>. No dose, interval, injection timing, reconstitution method or sourcing appears anywhere in this deck.</li>
+      <li>Searches were run on PubMed on <b>16 December 2026</b>, with DOI resolution through Crossref and access status through Unpaywall. Seventeen search strings are logged in <code>data/screening.csv</code>.</li>
+      <li>This is <b>not a systematic review</b>: there was no prospective protocol and no duplicate screening. It is a targeted search with its method and date recorded.</li>
+      <li>Every record is classified by evidence level and by organism, and nothing is charted unless its numbers were confirmed against the published abstract.</li>
+    </ul>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">04 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="pathways" data-slide-index="4" data-title="Two receptors, two signalling routes, one hormone" data-original-skipped="false" data-notes="The diagram earns its place because the rest of the deck treats the two receptors separately. Note that the somatostatin arm is drawn as a third input: much of what looks like receptor fatigue in the glucose experiments is somatostatin tone, not the receptor at all."><div class="badge b-ce">Cellular evidence</div>
+  <div class="pad">
+    <div class="kicker">04 / Mechanism</div>
+    <div class="rule"></div>
+    <h1 class="sl">Two receptors, two signalling routes, one hormone</h1>
+    <p class="claim">Ipamorelin and modified GRF(1-29) hit different receptors with different second messengers, which is why they are stacked and why they desensitise differently.</p>
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 520" role="img" aria-label="Signalling pathways of the GHRH receptor and the ghrelin receptor converging on the somatotroph"><rect width="1696" height="520" fill="#ffffff"/><g><rect x="40" y="18" width="430" height="72" fill="#f2f2f0" stroke="#111111" stroke-width="2"/><text x="60" y="50" font-size="23" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRHR</text><text x="60" y="76" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">modified GRF(1-29), sermorelin, CJC-1295</text><line x1="255" y1="92" x2="255" y2="120" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="40" y="128" width="430" height="54" fill="#ffffff" stroke="#d8d8d8" stroke-width="1.5"/><text x="60" y="162" font-size="19" font-weight="500" fill="#111111" text-anchor="start" letter-spacing="0" style="">Gαs → adenylate cyclase</text><line x1="255" y1="182" x2="255" y2="210" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="40" y="218" width="430" height="54" fill="#ffffff" stroke="#d8d8d8" stroke-width="1.5"/><text x="60" y="252" font-size="19" font-weight="500" fill="#111111" text-anchor="start" letter-spacing="0" style="">cAMP → PKA</text><line x1="255" y1="272" x2="255" y2="300" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="40" y="308" width="430" height="54" fill="#ffffff" stroke="#d8d8d8" stroke-width="1.5"/><text x="60" y="342" font-size="19" font-weight="500" fill="#111111" text-anchor="start" letter-spacing="0" style="">GH transcription and release</text></g><g><rect x="620" y="18" width="430" height="72" fill="#f2f2f0" stroke="#111111" stroke-width="2"/><text x="640" y="50" font-size="23" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHSR-1a</text><text x="640" y="76" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">ipamorelin, hexarelin, GHRP-2/6, ghrelin</text><line x1="835" y1="92" x2="835" y2="120" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="620" y="128" width="430" height="54" fill="#ffffff" stroke="#d8d8d8" stroke-width="1.5"/><text x="640" y="162" font-size="19" font-weight="500" fill="#111111" text-anchor="start" letter-spacing="0" style="">Gαq → phospholipase C</text><line x1="835" y1="182" x2="835" y2="210" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="620" y="218" width="430" height="54" fill="#ffffff" stroke="#d8d8d8" stroke-width="1.5"/><text x="640" y="252" font-size="19" font-weight="500" fill="#111111" text-anchor="start" letter-spacing="0" style="">IP₃ → intracellular Ca²⁺</text><line x1="835" y1="272" x2="835" y2="300" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="620" y="308" width="430" height="54" fill="#ffffff" stroke="#d8d8d8" stroke-width="1.5"/><text x="640" y="342" font-size="19" font-weight="500" fill="#111111" text-anchor="start" letter-spacing="0" style="">GH release</text></g><rect x="1200" y="18" width="456" height="72" fill="#fff4f1" stroke="#ff3300" stroke-width="2"/><text x="1220" y="50" font-size="23" font-weight="800" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">Somatostatin tone</text><text x="1220" y="76" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">raised by glucose and free fatty acids</text><line x1="1428" y1="92" x2="1428" y2="380" stroke="#ff3300" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#bar)"/><text x="1446" y="240" font-size="17" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">inhibits</text><rect x="40" y="398" width="1616" height="92" fill="#f2f2f0" stroke="#111111" stroke-width="2.5"/><text x="64" y="438" font-size="24" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Pituitary somatotroph</text><text x="64" y="468" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">one releasable GH pool, two input routes, one inhibitory brake</text><line x1="255" y1="382" x2="255" y2="396" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><line x1="835" y1="382" x2="835" y2="396" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><text x="1636" y="468" font-size="20" font-weight="700" fill="#ff3300" text-anchor="end" letter-spacing="0" style="">GH → IGF-1</text></svg>
+</div>
+<p class="fine">GHRH at GHRHR drives cAMP and PKA; the ghrelin receptor GHSR-1a drives phospholipase C, IP<sub>3</sub> and a rise in intracellular calcium <span class="r"><a class="refchip" href="#ref-30" data-ref="30" title="Camina JP 2004">30</a> <a class="refchip" href="#ref-29" data-ref="29" title="Orkin RD 2003">29</a></span>. A GHS also behaves functionally as if it opposes somatostatin tone <span class="r"><a class="refchip" href="#ref-11" data-ref="11" title="Jaffe CA 1993">11</a></span>, which is the usual explanation for why the two classes are more than additive together <span class="r"><a class="refchip" href="#ref-14" data-ref="14" title="Bowers CY 1996">14</a></span>.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">05 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="dac" data-slide-index="5" data-title="The DAC is a maleimide group, and it is the whole story" data-original-skipped="false" data-notes="This is the slide to point at when someone cites the Teichman half-life for a no-DAC product. The 5.8 to 8.1 days is a property of a covalent bond to albumin. The no-DAC molecule has no such bond, and no published half-life of its own."><div class="badge b-an">Animal evidence</div>
+  <div class="pad">
+    <div class="kicker">05 / Compound identity</div>
+    <div class="rule"></div>
+    <h1 class="sl">The DAC is a maleimide group, and it is the whole story</h1>
+    <p class="claim">Remove the albumin-binding group and you remove every published reason to expect multi-day activity.</p>
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 470" role="img" aria-label="Comparison of CJC-1295 with and without the drug affinity complex"><rect width="1696" height="470" fill="#ffffff"/><rect x="40" y="24" width="1616" height="86" fill="#f2f2f0" stroke="#111111" stroke-width="2"/><text x="64" y="58" font-size="23" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Shared backbone: tetrasubstituted hGRF(1-29)</text><text x="64" y="90" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">substitutions resist exopeptidase and DPP-IV cleavage — they buy minutes [Rivier 1988; Jetté 2005]</text><line x1="440" y1="112" x2="440" y2="150" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="40" y="152" width="800" height="256" fill="#f2f2f0" stroke="#111111" stroke-width="2.5"/><text x="64" y="190" font-size="23" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">WITH DAC</text><text x="64" y="226" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">+ Nε-3-maleimidopropionamide lysine at the C terminus</text><text x="64" y="258" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">binds covalently to Cys34 of serum albumin</text><text x="64" y="290" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">rat: 4× the 2 h GH AUC of hGRF(1-29); in plasma > 72 h</text><text x="64" y="322" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">human: half-life 5.8–8.1 days; GH up 2–10× for ≥ 6 days</text><rect x="64" y="334" width="752" height="52" fill="#111111"/><text x="80" y="367" font-size="20" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">Two randomised placebo-controlled human trials</text><line x1="1276" y1="112" x2="1276" y2="150" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="896" y="152" width="760" height="256" fill="#fff4f1" stroke="#ff3300" stroke-width="2.5"/><text x="920" y="190" font-size="23" font-weight="800" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">WITHOUT DAC</text><text x="920" y="226" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">no maleimide group</text><text x="920" y="258" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">cannot bind albumin</text><text x="920" y="290" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">sold as “modified GRF(1-29)” / “CJC-1295 no DAC”</text><text x="920" y="322" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">human half-life and GH time course: never published</text><rect x="920" y="334" width="712" height="52" fill="#ff3300"/><text x="936" y="367" font-size="20" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">No human study of any kind</text><text x="40" y="448" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">The multi-day kinetics belong to the albumin bond, not to the peptide. Remove the bond and the published evidence does not follow.</text></svg>
+</div>
+<p class="fine">CJC-1295 gave a 4-fold greater 2-hour GH area under the curve than unmodified hGRF(1-29) in rats and remained detectable in plasma beyond 72 hours, with immunoreactivity on the albumin band from 15 minutes <span class="r"><a class="refchip" href="#ref-32" data-ref="32" title="Jette L 2005">32</a></span>. In healthy adults the same compound had an estimated half-life of 5.8&ndash;8.1 days <span class="r"><a class="refchip" href="#ref-36" data-ref="36" title="Teichman SL 2006">36</a></span>. The substitutions on the GRF(1-29) backbone, which both forms share, were designed to resist exopeptidase and DPP-IV cleavage <span class="r"><a class="refchip" href="#ref-8" data-ref="8" title="Rivier J 1988">8</a></span>; they extend minutes, not days.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">06 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="ipakinetics" data-slide-index="6" data-title="Ipamorelin in humans: one dose, one pulse, two hours" data-original-skipped="false" data-notes="The curve is drawn as a schematic and labelled as one. The published values are the peak at 0.67 hours, the exponential decline at every dose, and the 2 hour terminal half-life; the shape between those points is illustrative. The variability point matters: PK was consistent, GH response was not."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">06 / Compound identity</div>
+    <div class="rule"></div>
+    <h1 class="sl">Ipamorelin in humans: one dose, one pulse, two hours</h1>
+    <p class="claim">The only human ipamorelin pharmacology study gave a single intravenous exposure and measured a single episode of GH release.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>What was measured <span class="r"><a class="refchip" href="#ref-23" data-ref="23" title="Gobburu JV 1999">23</a></span></h3>
+    <table class="grid small">
+      <tr><td>Design</td><td>Dose escalation, 5 IV infusion rates over 15 min</td></tr>
+      <tr><td>Subjects</td><td>8 healthy men at each of 5 dose levels (n = 40)</td></tr>
+      <tr><td>Terminal half-life</td><td>2 hours</td></tr>
+      <tr><td>Clearance</td><td>0.078 L/h/kg</td></tr>
+      <tr><td>Volume at steady state</td><td>0.22 L/kg</td></tr>
+      <tr><td>GH peak</td><td>0.67 hours after dosing</td></tr>
+      <tr><td>GH decline</td><td>Exponential to negligible, at every dose</td></tr>
+      <tr><td>SC<sub>50</sub></td><td>214 nmol/L</td></tr>
+      <tr><td>Maximal GH production rate</td><td>694 mIU/L/h</td></tr>
+    </table>
+  </div>
+  <div>
+    <div class="figwrap small-fig">
+<svg viewBox="0 0 800 430" role="img" aria-label="Schematic growth hormone response after a single ipamorelin exposure"><rect width="800" height="430" fill="#ffffff"/><line x1="92" y1="40" x2="756" y2="40" stroke="#d8d8d8" stroke-width="1"/><line x1="92" y1="113.5" x2="756" y2="113.5" stroke="#d8d8d8" stroke-width="1"/><line x1="92" y1="187" x2="756" y2="187" stroke="#d8d8d8" stroke-width="1"/><line x1="92" y1="260.5" x2="756" y2="260.5" stroke="#d8d8d8" stroke-width="1"/><line x1="92" y1="334" x2="756" y2="334" stroke="#d8d8d8" stroke-width="1"/><line x1="92" y1="334" x2="756" y2="334" stroke="#111111" stroke-width="2"/><line x1="92" y1="40" x2="92" y2="334" stroke="#111111" stroke-width="2"/><line x1="92" y1="334" x2="92" y2="341" stroke="#111111" stroke-width="2"/><text x="92" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">0</text><line x1="202.667" y1="334" x2="202.667" y2="341" stroke="#111111" stroke-width="2"/><text x="202.667" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">1</text><line x1="313.333" y1="334" x2="313.333" y2="341" stroke="#111111" stroke-width="2"/><text x="313.333" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">2</text><line x1="424" y1="334" x2="424" y2="341" stroke="#111111" stroke-width="2"/><text x="424" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">3</text><line x1="534.667" y1="334" x2="534.667" y2="341" stroke="#111111" stroke-width="2"/><text x="534.667" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">4</text><line x1="645.333" y1="334" x2="645.333" y2="341" stroke="#111111" stroke-width="2"/><text x="645.333" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">5</text><line x1="756" y1="334" x2="756" y2="341" stroke="#111111" stroke-width="2"/><text x="756" y="364" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">6</text><text x="424" y="394" font-size="18" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">hours after dosing</text><text x="78" y="46" font-size="18" font-weight="600" fill="#111111" text-anchor="end" letter-spacing="0" style="">GH</text><text x="78" y="334" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">0</text><polyline points="92.0,334.0 94.8,332.6 97.5,329.7 100.3,325.8 103.1,321.0 105.8,315.4 108.6,309.1 111.4,302.1 114.1,294.5 116.9,286.3 119.7,277.5 122.4,268.2 125.2,258.4 128.0,248.1 130.7,237.3 133.5,226.0 136.3,214.2 139.0,202.0 141.8,189.4 144.6,176.3 147.3,162.8 150.1,148.9 152.9,134.6 155.6,119.9 158.4,104.8 161.2,89.4 163.9,73.5 166.7,62.3 169.5,70.9 172.2,79.2 175.0,87.2 177.8,95.0 180.5,102.6 183.3,109.9 186.1,116.9 188.8,123.8 191.6,130.4 194.4,136.8 197.1,143.0 199.9,149.1 202.7,154.9 205.4,160.6 208.2,166.0 211.0,171.3 213.7,176.5 216.5,181.4 219.3,186.2 222.0,190.9 224.8,195.4 227.6,199.8 230.3,204.0 233.1,208.1 235.9,212.1 238.6,215.9 241.4,219.7 244.2,223.3 246.9,226.8 249.7,230.1 252.5,233.4 255.2,236.6 258.0,239.7 260.8,242.6 263.5,245.5 266.3,248.3 269.1,251.0 271.8,253.6 274.6,256.2 277.4,258.6 280.1,261.0 282.9,263.3 285.7,265.5 288.4,267.7 291.2,269.8 294.0,271.8 296.7,273.8 299.5,275.7 302.3,277.5 305.0,279.3 307.8,281.0 310.6,282.7 313.3,284.3 316.1,285.9 318.9,287.4 321.6,288.9 324.4,290.3 327.2,291.7 329.9,293.0 332.7,294.3 335.5,295.5 338.2,296.8 341.0,297.9 343.8,299.1 346.5,300.2 349.3,301.2 352.1,302.3 354.8,303.3 357.6,304.2 360.4,305.2 363.1,306.1 365.9,307.0 368.7,307.8 371.4,308.6 374.2,309.4 377.0,310.2 379.7,311.0 382.5,311.7 385.3,312.4 388.0,313.1 390.8,313.7 393.6,314.4 396.3,315.0 399.1,315.6 401.9,316.2 404.6,316.7 407.4,317.3 410.2,317.8 412.9,318.3 415.7,318.8 418.5,319.3 421.2,319.8 424.0,320.2 426.8,320.6 429.5,321.1 432.3,321.5 435.1,321.9 437.8,322.3 440.6,322.6 443.4,323.0 446.1,323.3 448.9,323.7 451.7,324.0 454.4,324.3 457.2,324.6 460.0,324.9 462.7,325.2 465.5,325.5 468.3,325.7 471.0,326.0 473.8,326.3 476.6,326.5 479.3,326.7 482.1,327.0 484.9,327.2 487.6,327.4 490.4,327.6 493.2,327.8 495.9,328.0 498.7,328.2 501.5,328.4 504.2,328.6 507.0,328.7 509.8,328.9 512.5,329.1 515.3,329.2 518.1,329.4 520.8,329.5 523.6,329.7 526.4,329.8 529.1,329.9 531.9,330.0 534.7,330.2 537.4,330.3 540.2,330.4 543.0,330.5 545.7,330.6 548.5,330.7 551.3,330.8 554.0,330.9 556.8,331.0 559.6,331.1 562.3,331.2 565.1,331.3 567.9,331.4 570.6,331.5 573.4,331.6 576.2,331.6 578.9,331.7 581.7,331.8 584.5,331.9 587.2,331.9 590.0,332.0 592.8,332.0 595.5,332.1 598.3,332.2 601.1,332.2 603.8,332.3 606.6,332.3 609.4,332.4 612.1,332.4 614.9,332.5 617.7,332.5 620.4,332.6 623.2,332.6 626.0,332.7 628.7,332.7 631.5,332.8 634.3,332.8 637.0,332.8 639.8,332.9 642.6,332.9 645.3,332.9 648.1,333.0 650.9,333.0 653.6,333.0 656.4,333.1 659.2,333.1 661.9,333.1 664.7,333.2 667.5,333.2 670.2,333.2 673.0,333.2 675.8,333.3 678.5,333.3 681.3,333.3 684.1,333.3 686.8,333.3 689.6,333.4 692.4,333.4 695.1,333.4 697.9,333.4 700.7,333.4 703.4,333.5 706.2,333.5 709.0,333.5 711.7,333.5 714.5,333.5 717.3,333.5 720.0,333.6 722.8,333.6 725.6,333.6 728.3,333.6 731.1,333.6 733.9,333.6 736.6,333.6 739.4,333.6 742.2,333.7 744.9,333.7 747.7,333.7 750.5,333.7 753.2,333.7 756.0,333.7" fill="none" stroke="#ff3300" stroke-width="3.5"/><line x1="166.147" y1="52" x2="166.147" y2="334" stroke="#111111" stroke-width="1.5" stroke-dasharray="5 4"/><text x="176.147" y="68" font-size="17" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="0" style="">peak at 0.67 h [measured]</text><text x="321.333" y="160" font-size="17" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="0" style="">terminal half-life 2 h [measured]</text><text x="748" y="240" font-size="34" font-weight="800" fill="#e6e6e4" text-anchor="end" letter-spacing="0.12em" style="">SCHEMATIC</text><text x="92" y="414" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">Shape illustrative. Measured values: peak 0.67 h, exponential decline at every dose, terminal half-life 2 h [Gobburu 1999, n = 40, IV].</text></svg>
+    </div>
+    <div class="callout warn">
+      <div class="callout-k">What this study cannot tell you</div>
+      <p>Single exposure. Intravenous, 15-minute infusion. Healthy young men. No second dose, so <b>no information about tolerance, recovery interval or dosing frequency</b>. The authors note that variability between individuals was larger for the pharmacodynamic parameters than for the pharmacokinetic ones.</p>
+    </div>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">07 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="definitions" data-slide-index="7" data-title="Four different things get called “receptor fatigue”" data-original-skipped="false" data-notes="This is the organising slide for the whole desensitisation section. A paper reporting a two-minute calcium desensitisation and a paper reporting an unchanged GH response at four months are not in conflict; they are measuring different levels. Pool depletion is the fifth candidate and the Rittmaster perifusion experiment is what rules it out as the main driver in vitro."><div class="badge b-df">Definitions</div>
+  <div class="pad">
+    <div class="kicker">07 / Definitions</div>
+    <div class="rule"></div>
+    <h1 class="sl">Four different things get called “receptor fatigue”</h1>
+    <p class="claim">Most disagreement about tolerance is a disagreement about which of these four is being measured.</p>
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 240" role="img" aria-label="Four levels at which desensitisation is measured"><rect width="1696" height="240" fill="#ffffff"/><rect x="40" y="48" width="390" height="118" fill="#111111"/><text x="62" y="92" font-size="22" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">Receptor signalling</text><text x="62" y="124" font-size="18" font-weight="400" fill="#ffffffcc" text-anchor="start" letter-spacing="0" style="">seconds to minutes</text><text x="62" y="152" font-size="15" font-weight="600" fill="#ffffff99" text-anchor="start" letter-spacing="0.1em" style="">level 1</text><path d="M432,107 l24,0" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="458" y="48" width="390" height="118" fill="#3d3d3d"/><text x="480" y="92" font-size="22" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">Receptor number</text><text x="480" y="124" font-size="18" font-weight="400" fill="#ffffffcc" text-anchor="start" letter-spacing="0" style="">hours</text><text x="480" y="152" font-size="15" font-weight="600" fill="#ffffff99" text-anchor="start" letter-spacing="0.1em" style="">level 2</text><path d="M850,107 l24,0" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="876" y="48" width="390" height="118" fill="#6b6b6b"/><text x="898" y="92" font-size="22" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">Somatotroph output</text><text x="898" y="124" font-size="18" font-weight="400" fill="#ffffffcc" text-anchor="start" letter-spacing="0" style="">hours to weeks</text><text x="898" y="152" font-size="15" font-weight="600" fill="#ffffff99" text-anchor="start" letter-spacing="0.1em" style="">level 3</text><path d="M1268,107 l24,0" stroke="#111111" stroke-width="2.5" marker-end="url(#ar)"/><rect x="1294" y="48" width="390" height="118" fill="#ff3300"/><text x="1316" y="92" font-size="22" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">Systemic feedback</text><text x="1316" y="124" font-size="18" font-weight="400" fill="#ffffffcc" text-anchor="start" letter-spacing="0" style="">hours to months</text><text x="1316" y="152" font-size="15" font-weight="600" fill="#ffffff99" text-anchor="start" letter-spacing="0.1em" style="">level 4</text><text x="40" y="206" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">A study at level 1 and a study at level 4 can disagree completely and both be right.</text></svg>
+</div>
+<table class="grid small">
+<thead><tr><th>Level</th><th>What is measured</th><th>Timescale in the evidence</th><th>Where from</th></tr></thead>
+<tbody>
+<tr><td>Receptor signalling</td><td>Calcium or cAMP response to a second dose</td><td>2&ndash;5 minutes</td><td>Cells <span class="r"><a class="refchip" href="#ref-29" data-ref="29" title="Orkin RD 2003">29</a> <a class="refchip" href="#ref-25" data-ref="25" title="Hansen BS 2001">25</a></span></td></tr>
+<tr><td>Receptor number</td><td>Surface binding sites, receptor mRNA</td><td>48% of sites lost by 2 h; reversed by 24 h</td><td>Cells <span class="r"><a class="refchip" href="#ref-4" data-ref="4" title="Bilezikjian LM 1986">4</a> <a class="refchip" href="#ref-18" data-ref="18" title="Aleppo G 1997">18</a> <a class="refchip" href="#ref-30" data-ref="30" title="Camina JP 2004">30</a></span></td></tr>
+<tr><td>Somatotroph output</td><td>GH released on re-challenge</td><td>Minutes to hours within a day; weeks with sustained dosing</td><td>Humans <span class="r"><a class="refchip" href="#ref-2" data-ref="2" title="Gelato MC 1985">2</a> <a class="refchip" href="#ref-5" data-ref="5" title="Hulse JA 1986">5</a> <a class="refchip" href="#ref-20" data-ref="20" title="Rahim A 1998">20</a></span></td></tr>
+<tr><td>Systemic feedback</td><td>Somatostatin tone, IGF-1, free fatty acids, glucose</td><td>Hours to months</td><td>Humans <span class="r"><a class="refchip" href="#ref-6" data-ref="6" title="Vance ML 1986">6</a> <a class="refchip" href="#ref-9" data-ref="9" title="Valcavi R 1990">9</a> <a class="refchip" href="#ref-19" data-ref="19" title="Khorram O 1997">19</a></span></td></tr>
+</tbody></table>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">08 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="infusion" data-slide-index="8" data-title="Continuous GHRH: the response is not sustained, and the next dose works less well" data-original-skipped="false" data-notes="Both studies are small and both are men only. The reason they still carry weight is the insulin arm in Vance: it separates a receptor problem from an empty pituitary, and it does so in people rather than in a dish."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">08 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Continuous GHRH: the response is not sustained, and the next dose works less well</h1>
+    <p class="claim">In healthy men, a continuous GHRH infusion produces an early peak, a progressive fall, and a markedly attenuated response to a subsequent bolus.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>Gelato 1985, 15 men <span class="r"><a class="refchip" href="#ref-2" data-ref="2" title="Gelato MC 1985">2</a></span></h3>
+    <ul class="tight">
+      <li>GHRH(1-44) 1 &micro;g/kg/h IV for 4 h. GH rose within 20 min to a peak of <b>43 &plusmn; 11 ng/mL</b> at 60&ndash;90 min, comparable to a maximally effective bolus (34 &plusmn; 8).</li>
+      <li>GH then fell progressively but never returned to baseline during the infusion.</li>
+      <li>A 1 &micro;g/kg bolus immediately afterwards gave <b>&Delta;GH 2.7 &plusmn; 0.9</b> versus <b>23 &plusmn; 3</b> after saline.</li>
+      <li>The same pattern appeared in perifused rat pituicytes, so a counter-regulatory somatostatin rise is not required to produce it.</li>
+    </ul>
+    <h3>Vance 1986, 10 men <span class="r"><a class="refchip" href="#ref-6" data-ref="6" title="Vance ML 1986">6</a></span></h3>
+    <ul class="tight">
+      <li>6 h GHRH infusion at 10 ng/kg/min, then either a supramaximal GHRH bolus or insulin.</li>
+      <li>GHRH bolus response was <b>reduced</b>. Insulin hypoglycaemia response was <b>greater</b> than on any other day.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="callout">
+      <div class="callout-k">The dissociation that matters</div>
+      <p>After hours of GHRH, the somatotroph is partly refractory <b>to GHRH</b> while its releasable GH pool is intact and still releasable <b>by a different stimulus</b>.</p>
+      <p>That is receptor-level, not an empty cell. The Rittmaster perifusion experiment makes the same point directly: blocking the initial GH release with somatostatin did not prevent the subsequent attenuation <span class="r"><a class="refchip" href="#ref-7" data-ref="7" title="Rittmaster RS 1987">7</a></span>.</p>
+    </div>
+    <div class="callout warn">
+      <div class="callout-k">Read the route before you generalise</div>
+      <p>These are <b>continuous intravenous infusions of GHRH(1-44)</b> in small groups of men. They are not subcutaneous injections of a substituted GRF(1-29) analogue, and a 4-hour infusion is not a daily injection.</p>
+    </div>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">09 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="pulsatile" data-slide-index="9" data-title="Pulsed GHRH: responsiveness falls, then comes back, within the same day" data-original-skipped="false" data-notes="Hulse is the one human study that looks like repeated dosing, and even it uses two hour intravenous pulses. The recovery by the fourth pulse is the part usually left out of online summaries, as is the null day versus night area result."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">09 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Pulsed GHRH: responsiveness falls, then comes back, within the same day</h1>
+    <p class="claim">Successive GHRH pulses two hours apart gave a blunted response by the second pulse and a restored response by the fourth, and night behaved differently from day.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>Hulse 1986 <span class="r"><a class="refchip" href="#ref-5" data-ref="5" title="Hulse JA 1986">5</a></span></h3>
+    <ul class="tight">
+      <li>Seven men, six GHRH pulses of 1 &micro;g/kg IV at 2-hour intervals, by day (0900&ndash;2100) and by night (2100&ndash;0900).</li>
+      <li>GH was blunted after the <b>first</b> daytime pulse (P = 0.02). Only <b>2 of 7</b> men responded to the second daytime pulse. Responsiveness was <b>restored by the fourth</b>.</li>
+      <li><b>All</b> subjects responded to the second nighttime pulse.</li>
+      <li>Total GH area did <b>not</b> differ between day and night: 6095 &plusmn; 1192 versus 6506 &plusmn; 1483 ng/min/mL (not significant).</li>
+      <li>A separate 10-hour continuous infusion produced unsustained, still-pulsatile GH, and a post-infusion bolus gave 4.4 &plusmn; 1.8 versus 10.3 &plusmn; 3.4 after placebo (P &lt; 0.05).</li>
+    </ul>
+  </div>
+  <div>
+    <div class="callout">
+      <div class="callout-k">Two findings, not one</div>
+      <p>The <b>per-pulse</b> response fell and recovered inside a single day. The <b>total</b> GH output over 12 hours was the same by day as by night.</p>
+      <p>Quoting the first without the second turns a physiological observation into a dosing claim it cannot support.</p>
+    </div>
+    <p class="fine">One week after a single injection of the DAC-bearing analogue, GH pulse frequency and amplitude were unchanged while trough GH rose 7.5-fold and mean GH rose 46% <span class="r"><a class="refchip" href="#ref-34" data-ref="34" title="Ionescu M 2006">34</a></span>. Sustained receptor occupancy in people did not abolish pulsatility.</p>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">10 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="trafficking" data-slide-index="10" data-title="GHSR-1a trafficking: minutes to desensitise, hours to recycle, in a dish" data-original-skipped="false" data-notes="The EC50 chart is real data from Bilezikjian: 9.2, 24.8, 46.2 and 154.7 picomolar at zero, two, four and eight hours of continuous exposure, with recovery by 24 hours. It is the cleanest quantitative picture of receptor-level desensitisation in the whole literature, and it is in rat cells."><div class="badge b-ce">Cellular evidence</div>
+  <div class="pad">
+    <div class="kicker">10 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl small">GHSR-1a trafficking: minutes to desensitise, hours to recycle, in a dish</h1>
+    <p class="claim">The ghrelin receptor desensitises within minutes and recovers surface binding only over about six hours in a transfected cell model. That number is not a human washout interval.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>What the cell work shows</h3>
+    <ul class="tight">
+      <li>Calcium response to hexarelin desensitises <b>2&ndash;5 minutes</b> after a first 10<sup>-7</sup> M dose, in CHO cells transfected with the human receptor <span class="r"><a class="refchip" href="#ref-29" data-ref="29" title="Orkin RD 2003">29</a></span>.</li>
+      <li>Ghrelin-bound GHSR-1a leaves the membrane after <b>20 minutes</b>, accumulates perinuclearly by <b>60 minutes</b>, and recycles slowly, with surface binding back to control <b>within 360 minutes</b> <span class="r"><a class="refchip" href="#ref-30" data-ref="30" title="Camina JP 2004">30</a></span>.</li>
+      <li>Internalisation is clathrin-dependent; blocking vacuolar H<sup>+</sup>-ATPases prevents recycling because the ligand does not dissociate <span class="r"><a class="refchip" href="#ref-30" data-ref="30" title="Camina JP 2004">30</a></span>.</li>
+      <li>On the GHRH side, agonist exposure cuts receptor mRNA to about half through cAMP <span class="r"><a class="refchip" href="#ref-18" data-ref="18" title="Aleppo G 1997">18</a></span>, costs 48% of binding sites by 2 hours with full recovery by 24 hours <span class="r"><a class="refchip" href="#ref-4" data-ref="4" title="Bilezikjian LM 1986">4</a></span>, and lowers efficacy without changing potency <span class="r"><a class="refchip" href="#ref-25" data-ref="25" title="Hansen BS 2001">25</a></span>. Surface receptor is replaced by de novo synthesis <span class="r"><a class="refchip" href="#ref-33" data-ref="33" title="Veyrat-Durebex C 2005">33</a></span>.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="figwrap small-fig">
+<svg viewBox="0 0 800 430" role="img" aria-label="GRF EC50 for GH release rising during continuous exposure"><rect width="800" height="430" fill="#ffffff"/><line x1="104" y1="330" x2="760" y2="330" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="336" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">0</text><line x1="104" y1="247.059" x2="760" y2="247.059" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="253.059" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">50</text><line x1="104" y1="164.118" x2="760" y2="164.118" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="170.118" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">100</text><line x1="104" y1="81.1765" x2="760" y2="81.1765" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="87.1765" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">150</text><line x1="104" y1="330" x2="760" y2="330" stroke="#111111" stroke-width="2"/><rect x="152" y="314.739" width="104" height="15.2612" fill="#111111"/><text x="204" y="302.739" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">9.2</text><text x="204" y="358" font-size="18" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">0</text><text x="204" y="380" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">control</text><rect x="304" y="288.861" width="104" height="41.1388" fill="#111111"/><text x="356" y="276.861" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">24.8</text><text x="356" y="358" font-size="18" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">2 h</text><rect x="456" y="253.362" width="104" height="76.6376" fill="#111111"/><text x="508" y="241.362" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">46.2</text><text x="508" y="358" font-size="18" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">4 h</text><rect x="608" y="73.38" width="104" height="256.62" fill="#ff3300"/><text x="660" y="61.38" font-size="19" font-weight="800" fill="#ff3300" text-anchor="middle" letter-spacing="0" style="">154.7</text><text x="660" y="358" font-size="18" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">8 h</text><text x="92" y="34" font-size="18" font-weight="700" fill="#111111" text-anchor="end" letter-spacing="0" style="">EC₅₀, pM</text><text x="432" y="408" font-size="18" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">duration of continuous 0.5 nM GRF exposure</text><text x="104" y="416" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">Rat anterior pituitary cells. A 17-fold loss of sensitivity by 8 h, reversible within 24 h [Bilezikjian 1986]. Cells, not people.</text></svg>
+    </div>
+    <div class="callout warn">
+      <div class="callout-k">Do not convert this into an injection schedule</div>
+      <p>These are transfected cell lines and rat pituitary cultures, stimulated continuously at concentrations chosen for the assay. The 360-minute figure is <b>recovery of surface binding to ghrelin in that model</b>. It is not an ipamorelin washout time, and it has never been measured in a person.</p>
+    </div>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">11 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="repeated" data-slide-index="11" data-title="Repeated dosing: three literatures that are usually quoted as one" data-original-skipped="false" data-notes="Walk the lanes left to right. Continuous infusion attenuates. Intermittent dosing for one to two weeks does not. Sustained twice-daily dosing for months attenuates by roughly half and then recovers. These are compatible findings about different schedules, not a controversy."><div class="badge b-mx">Mixed evidence levels</div>
+  <div class="pad">
+    <div class="kicker">11 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Repeated dosing: three literatures that are usually quoted as one</h1>
+    <p class="claim">Sort the repeated-stimulation studies by what was actually given and for how long, and the apparent contradiction disappears.</p>
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 576" role="img" aria-label="Repeated stimulation studies grouped by dosing schedule"><rect width="1696" height="576" fill="#ffffff"/><rect x="40" y="8" width="1616" height="27" fill="#111111"/><text x="56" y="27" font-size="15" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0.12em" style="">CONTINUOUS INFUSION</text><line x1="40" y1="70" x2="1656" y2="70" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="63" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRH 4 h IV, 15 men</text><text x="610" y="63" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">next bolus ΔGH 2.7 vs 23</text><text x="1300" y="63" font-size="16.5" font-weight="700" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">▼  response fell</text><text x="1656" y="63" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Gelato 1985</text><line x1="40" y1="103" x2="1656" y2="103" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="96" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRH 6 h IV, 10 men</text><text x="610" y="96" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRH response down, insulin response up</text><text x="1300" y="96" font-size="16.5" font-weight="700" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">▼  response fell</text><text x="1656" y="96" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Vance 1986</text><line x1="40" y1="136" x2="1656" y2="136" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="129" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRH 10 h IV, 8 men</text><text x="610" y="129" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">next bolus 4.4 vs 10.3</text><text x="1300" y="129" font-size="16.5" font-weight="700" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">▼  response fell</text><text x="1656" y="129" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Hulse 1986</text><line x1="40" y1="169" x2="1656" y2="169" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="162" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRP-6 34 h IV, 9 men</text><text x="610" y="162" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">pituitary stayed sensitive; IGF-1 up</text><text x="1300" y="162" font-size="16.5" font-weight="700" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">●  no fall</text><text x="1656" y="162" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Jaffe 1993</text><rect x="40" y="180" width="1616" height="27" fill="#111111"/><text x="56" y="199" font-size="15" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0.12em" style="">INTERMITTENT, 1–2 WEEKS</text><line x1="40" y1="242" x2="1656" y2="242" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="235" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Hexarelin intranasal 8 d, 7</text><text x="610" y="235" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">229 → 343 µg/L/h</text><text x="1300" y="235" font-size="16.5" font-weight="700" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">●  no fall</text><text x="1656" y="235" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Ghigo 1996</text><line x1="40" y1="275" x2="1656" y2="275" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="268" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Hexarelin oral 15 d, 7</text><text x="610" y="268" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">258 → 238 µg/L/h</text><text x="1300" y="268" font-size="16.5" font-weight="700" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">●  no fall</text><text x="1656" y="268" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Ghigo 1996</text><line x1="40" y1="308" x2="1656" y2="308" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="301" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">GHRH(1-29) SC BID 14 d, 10</text><text x="610" y="301" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">IV GHRH test unchanged</text><text x="1300" y="301" font-size="16.5" font-weight="700" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">●  no fall</text><text x="1656" y="301" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Corpas 1992</text><rect x="40" y="319" width="1616" height="27" fill="#111111"/><text x="56" y="338" font-size="15" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0.12em" style="">SUSTAINED, MONTHS</text><line x1="40" y1="381" x2="1656" y2="381" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="374" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Hexarelin SC BID 16 wk, 12</text><text x="610" y="374" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">AUC 19.1 → 10.5, recovers off drug</text><text x="1300" y="374" font-size="16.5" font-weight="700" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">▼  response fell</text><text x="1656" y="374" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Rahim 1998</text><line x1="40" y1="414" x2="1656" y2="414" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="407" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Hexarelin nasal 6–10 mo, 7 children</text><text x="610" y="407" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">peak GH halved, growth velocity up</text><text x="1300" y="407" font-size="16.5" font-weight="700" fill="#b07500" text-anchor="start" letter-spacing="0" style="">◆  test and outcome diverged</text><text x="1656" y="407" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Klinger 1996</text><line x1="40" y1="447" x2="1656" y2="447" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="440" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">[Nle27]GHRH(1-29) nightly 16 wk, 19</text><text x="610" y="440" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">acute GH release sustained; IGF-1 drifts back</text><text x="1300" y="440" font-size="16.5" font-weight="700" fill="#b07500" text-anchor="start" letter-spacing="0" style="">◆  test and outcome diverged</text><text x="1656" y="440" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Khorram 1997</text><rect x="40" y="458" width="1616" height="27" fill="#111111"/><text x="56" y="477" font-size="15" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0.12em" style="">ANIMAL, REPEATED DOSE</text><line x1="40" y1="520" x2="1656" y2="520" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="513" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Ipamorelin SC TID 15 d, rats</text><text x="610" y="513" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">ipamorelin re-challenge down slightly; GHRH unchanged</text><text x="1300" y="513" font-size="16.5" font-weight="700" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">▼  response fell</text><text x="1656" y="513" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Johansen 1999</text><line x1="40" y1="553" x2="1656" y2="553" stroke="#d8d8d8" stroke-width="1"/><text x="56" y="546" font-size="17.5" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Ipamorelin daily 21 d, rats</text><text x="610" y="546" font-size="17.5" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">in vitro GH release enhanced, not reduced</text><text x="1300" y="546" font-size="16.5" font-weight="700" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">▲  response rose</text><text x="1656" y="546" font-size="15.5" font-weight="400" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">Jiménez-Reina 2002</text></svg>
+</div>
+<p class="fine">Nothing in this figure is modified GRF(1-29) without DAC, and nothing in it is repeated-dose ipamorelin in a human being. The closest approach to the second is 15 days of ipamorelin three times daily in rats, where the GH response to an ipamorelin re-challenge was marginally reduced (P &lt; 0.03) while the response to GHRH was unchanged <span class="r"><a class="refchip" href="#ref-24" data-ref="24" title="Johansen PB 1999">24</a></span>.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">12 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="hexarelin16" data-slide-index="12" data-title="Sixteen weeks of twice-daily GHS: a 45% fall, fully reversible" data-original-skipped="false" data-notes="If anyone wants a single number for GHS tolerance in humans, this is the closest thing: about a 45 percent fall in the acute GH response over 16 weeks of twice-daily dosing, back to baseline within four weeks off. It is hexarelin, not ipamorelin, and it is twelve people without a control group."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">12 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl">Sixteen weeks of twice-daily GHS: a 45% fall, fully reversible</h1>
+    <p class="claim">The best human evidence on sustained GHS dosing shows a progressive fall in the acute GH response and complete recovery four weeks after stopping.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <div class="figwrap small-fig">
+<svg viewBox="0 0 800 430" role="img" aria-label="Growth hormone area under the curve falling over 16 weeks of twice-daily hexarelin and recovering after stopping"><rect width="800" height="430" fill="#ffffff"/><line x1="104" y1="320" x2="744" y2="320" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="326" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">0</text><line x1="104" y1="267.692" x2="744" y2="267.692" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="273.692" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">5</text><line x1="104" y1="215.385" x2="744" y2="215.385" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="221.385" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">10</text><line x1="104" y1="163.077" x2="744" y2="163.077" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="169.077" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">15</text><line x1="104" y1="110.769" x2="744" y2="110.769" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="116.769" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">20</text><line x1="104" y1="58.4615" x2="744" y2="58.4615" stroke="#d8d8d8" stroke-width="1"/><text x="92" y="64.4615" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">25</text><rect x="104" y="48" width="512" height="272" fill="#fafaf8"/><line x1="104" y1="320" x2="744" y2="320" stroke="#111111" stroke-width="2"/><text x="360" y="68" font-size="17" font-weight="700" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">on treatment, twice daily</text><polyline points="104.0,120.2 136.0,183.0 232.0,191.3 616.0,210.2" fill="none" stroke="#111111" stroke-width="3.5"/><polyline points="616.0,210.2 744.0,117.0" fill="none" stroke="#1f7a4d" stroke-width="3.5" stroke-dasharray="8 6"/><line x1="104" y1="145.292" x2="104" y2="95.0769" stroke="#111111" stroke-width="2"/><circle cx="104" cy="120.185" r="7" fill="#111111"/><text x="104" y="95.3846" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">19.1</text><text x="104" y="348" font-size="17" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">wk 0</text><line x1="136" y1="207.015" x2="136" y2="158.892" stroke="#111111" stroke-width="2"/><circle cx="136" cy="182.954" r="7" fill="#111111"/><text x="136" y="158.354" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">13.1</text><text x="136" y="348" font-size="17" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">wk 1</text><line x1="232" y1="216.431" x2="232" y2="166.215" stroke="#111111" stroke-width="2"/><circle cx="232" cy="191.323" r="7" fill="#111111"/><text x="232" y="166.523" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">12.3</text><text x="232" y="348" font-size="17" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">wk 4</text><line x1="616" y1="228.985" x2="616" y2="191.323" stroke="#111111" stroke-width="2"/><circle cx="616" cy="210.154" r="7" fill="#111111"/><text x="616" y="186.554" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">10.5</text><text x="616" y="348" font-size="17" font-weight="600" fill="#111111" text-anchor="middle" letter-spacing="0" style="">wk 16</text><line x1="744" y1="155.754" x2="744" y2="78.3385" stroke="#1f7a4d" stroke-width="2"/><circle cx="744" cy="117.046" r="7" fill="#1f7a4d"/><text x="744" y="89.6462" font-size="18" font-weight="800" fill="#1f7a4d" text-anchor="middle" letter-spacing="0" style="">19.4</text><text x="744" y="348" font-size="17" font-weight="600" fill="#1f7a4d" text-anchor="middle" letter-spacing="0" style="">4 wk off</text><text x="92" y="34" font-size="18" font-weight="700" fill="#111111" text-anchor="end" letter-spacing="0" style="">GH AUC, µg/L/h</text><text x="104" y="394" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">Mean ± SEM, 12 healthy elderly subjects. Change over the study P = 0.0003; week 4 P < 0.05; week 16 P < 0.01.</text><text x="104" y="416" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">Four weeks after stopping, 19.4 ± 3.7 — not different from week 0 [Rahim 1998]. Hexarelin, not ipamorelin.</text></svg>
+    </div>
+  </div>
+  <div>
+    <h3>Rahim 1998, 12 healthy elderly subjects <span class="r"><a class="refchip" href="#ref-20" data-ref="20" title="Rahim A 1998">20</a> <a class="refchip" href="#ref-21" data-ref="21" title="Rahim A 1998">21</a></span></h3>
+    <ul class="tight">
+      <li>Subcutaneous hexarelin twice daily for 16 weeks. GH area under the curve fell from <b>19.1 &plusmn; 2.4</b> to <b>10.5 &plusmn; 1.8</b> &micro;g/L/h (change over the study P = 0.0003; week 4 P &lt; 0.05, week 16 P &lt; 0.01).</li>
+      <li>Four weeks after stopping it was <b>19.4 &plusmn; 3.7</b>, not different from week 0.</li>
+      <li>The authors' own summary: the attenuation is <b>partial and reversible</b>.</li>
+    </ul>
+    <h3>The contrast that defines the boundary</h3>
+    <ul class="tight">
+      <li><b>8&ndash;15 days</b> of intermittent intranasal or oral hexarelin in elderly subjects: <b>no</b> desensitisation (229.4 &plusmn; 35.9 &rarr; 342.5 &plusmn; 199.3 intranasal; 257.6 &plusmn; 72.0 &rarr; 237.8 &plusmn; 42.8 oral) <span class="r"><a class="refchip" href="#ref-15" data-ref="15" title="Ghigo E 1996">15</a></span>.</li>
+      <li><b>34 h</b> of continuous GHRP-6 infusion: pituitary stayed sensitive, IGF-1 rose from 252 &plusmn; 23 to 312 &plusmn; 23 &micro;g/L <span class="r"><a class="refchip" href="#ref-11" data-ref="11" title="Jaffe CA 1993">11</a></span>.</li>
+      <li>Whether desensitisation appears "depends in part on the dosage and frequency of administration" <span class="r"><a class="refchip" href="#ref-14" data-ref="14" title="Bowers CY 1996">14</a></span>.</li>
+    </ul>
+    <p class="fine">Twelve subjects, no placebo arm, hexarelin rather than ipamorelin, and a provocative-test endpoint rather than a clinical one.</p>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">13 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="dissociation" data-slide-index="13" data-title="A blunted provocative test is not a lost clinical effect" data-original-skipped="false" data-notes="This is the intellectual centre of the desensitisation half of the talk. Everyone argues about whether the receptor fatigues. Almost nobody asks whether that question predicts anything a patient would notice, and the one dataset that addresses it found the two came apart."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">13 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl">A blunted provocative test is not a lost clinical effect</h1>
+    <p class="claim">In short children, the acute GH response to hexarelin fell by half within a week and stayed down for six months, while growth velocity rose.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>Klinger 1996, 7 prepubertal children <span class="r"><a class="refchip" href="#ref-17" data-ref="17" title="Klinger B 1996">17</a></span></h3>
+    <table class="grid small">
+      <tr><th></th><th>Before</th><th>On treatment</th><th>After stopping</th></tr>
+      <tr><td>Peak GH, intranasal bolus</td><td>70.6 &plusmn; 28.2</td><td>34.1 &plusmn; 15.7 at day 7 (P &lt; 0.002); 37.5 &plusmn; 10.3 at 6 months (P &lt; 0.03)</td><td>&mdash;</td></tr>
+      <tr><td>Peak GH, IV bolus</td><td>84.8 &plusmn; 52.5</td><td>19.8 &plusmn; 10.9 at end (P &lt; 0.05)</td><td>42.1 &plusmn; 4.7 at 3 months (P &lt; 0.005)</td></tr>
+      <tr><td>Growth velocity, cm/year</td><td>5.3 &plusmn; 0.9</td><td colspan="2"><b>7.4 &plusmn; 1.6</b> at 6&ndash;10 months (P &lt; 0.005)</td></tr>
+    </table>
+    <p class="fine">Peak GH in mU/L. Seven children, no control group, constitutionally short rather than GH deficient.</p>
+  </div>
+  <div>
+    <div class="callout">
+      <div class="callout-k">Why this slide exists</div>
+      <p>The provocative GH response and the clinical outcome moved in <b>opposite directions</b> in the same children at the same time.</p>
+      <p>So "the receptor is desensitised" and "the drug stopped working" are different claims, and the first does not establish the second. Equally, a preserved GH spike does not establish benefit. In this literature the GH response is a <b>surrogate</b>, and surrogates have failed before in this exact drug class.</p>
+    </div>
+    <p class="fine">The same caution runs the other way for IGF-1: four months of nightly GRF(1-29) analogue raised IGF-1 within 2 weeks, held it up for 12 weeks, and saw it drift back toward baseline by week 16, while the acute GH release stayed intact throughout <span class="r"><a class="refchip" href="#ref-19" data-ref="19" title="Khorram O 1997">19</a></span>.</p>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">14 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="verdict1" data-slide-index="14" data-title="Receptor fatigability: verdict and uncertainty" data-original-skipped="false" data-notes="The red cells are the honest answer to the question that prompted this review. For the two compounds people actually inject, there is no human repeated-dose receptor data at all. The green cells are real but they are about GHRH, hexarelin and GHRP-6."><div class="badge b-sy">Synthesis</div>
+  <div class="pad">
+    <div class="kicker">14 / Question 1</div>
+    <div class="rule"></div>
+    <h1 class="sl">Receptor fatigability: verdict and uncertainty</h1>
+    
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 570" role="img" aria-label="Matrix of evidence confidence by agent and by level of measurement"><rect width="1696" height="570" fill="#ffffff"/><text x="620" y="56" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">GHRH / GHRH</text><text x="620" y="80" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">analogues</text><text x="920" y="56" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">Hexarelin,</text><text x="920" y="80" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">GHRP-6, ghrelin</text><text x="1220" y="56" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">Ipamorelin</text><text x="1520" y="56" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">Modified GRF(1-29)</text><text x="1520" y="80" font-size="18" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">without DAC</text><line x1="40" y1="110" x2="1670" y2="110" stroke="#111111" stroke-width="2.5"/><text x="48" y="156" font-size="20" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Cellular desensitisation</text><rect x="478" y="125" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="620" y="156" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="778" y="125" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="920" y="156" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="1078" y="125" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1220" y="156" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="1378" y="125" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1520" y="156" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><line x1="40" y1="180" x2="1670" y2="180" stroke="#d8d8d8" stroke-width="1"/><text x="48" y="218" font-size="20" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Receptor number / recycling</text><rect x="478" y="187" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="620" y="218" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="778" y="187" width="284" height="48" fill="#b07500" stroke="#ffffff" stroke-width="2"/><text x="920" y="218" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">limited</text><rect x="1078" y="187" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1220" y="218" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="1378" y="187" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1520" y="218" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><line x1="40" y1="242" x2="1670" y2="242" stroke="#d8d8d8" stroke-width="1"/><text x="48" y="280" font-size="20" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Acute human GH response</text><rect x="478" y="249" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="620" y="280" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="778" y="249" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="920" y="280" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="1078" y="249" width="284" height="48" fill="#b07500" stroke="#ffffff" stroke-width="2"/><text x="1220" y="280" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">limited</text><rect x="1378" y="249" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1520" y="280" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><line x1="40" y1="304" x2="1670" y2="304" stroke="#d8d8d8" stroke-width="1"/><text x="48" y="342" font-size="20" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Repeated-dose human response</text><rect x="478" y="311" width="284" height="48" fill="#b07500" stroke="#ffffff" stroke-width="2"/><text x="620" y="342" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">limited</text><rect x="778" y="311" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="920" y="342" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="1078" y="311" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1220" y="342" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="1378" y="311" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1520" y="342" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><line x1="40" y1="366" x2="1670" y2="366" stroke="#d8d8d8" stroke-width="1"/><text x="48" y="404" font-size="20" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Effect of a glucose load</text><rect x="478" y="373" width="284" height="48" fill="#1f7a4d" stroke="#ffffff" stroke-width="2"/><text x="620" y="404" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">well evidenced</text><rect x="778" y="373" width="284" height="48" fill="#b07500" stroke="#ffffff" stroke-width="2"/><text x="920" y="404" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">limited</text><rect x="1078" y="373" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1220" y="404" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="1378" y="373" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1520" y="404" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><line x1="40" y1="428" x2="1670" y2="428" stroke="#d8d8d8" stroke-width="1"/><text x="48" y="466" font-size="20" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Glycaemic index effect</text><rect x="478" y="435" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="620" y="466" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="778" y="435" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="920" y="466" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="1078" y="435" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1220" y="466" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><rect x="1378" y="435" width="284" height="48" fill="#ff3300" stroke="#ffffff" stroke-width="2"/><text x="1520" y="466" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0" style="">no evidence</text><line x1="40" y1="490" x2="1670" y2="490" stroke="#d8d8d8" stroke-width="1"/><text x="40" y="530" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">Two of the four columns are the compounds this review is about. Neither has a single filled cell above “limited”.</text></svg>
+</div>
+<p class="fine">Confidence reflects study design, species, and whether the compound tested is the compound in question. No cell marked "no evidence" should be filled in by analogy from a neighbouring cell.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">15 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="glucose-spont" data-slide-index="15" data-title="Oral glucose suppresses spontaneous GH, then lets it rebound" data-original-skipped="false" data-notes="Note the free fatty acid finding. Discussion of meal timing with these compounds is almost always about carbohydrate, but in the one study that tested both, a lipid infusion blunted the GHRH response just as effectively."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">15 / Question 3</div>
+    <div class="rule"></div>
+    <h1 class="sl">Oral glucose suppresses spontaneous GH, then lets it rebound</h1>
+    <p class="claim">A glucose load drops GH to the floor for roughly two hours and is followed by a rebound, and the rebound differs by age and by body composition.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>What is established</h3>
+    <ul class="tight">
+      <li><b>Children:</b> GH suppressed below 1 &micro;g/L for <b>135 minutes</b> after glucose, then rising <span class="r"><a class="refchip" href="#ref-12" data-ref="12" title="Valcavi R 1994">12</a></span>.</li>
+      <li><b>Adults:</b> suppression persisted through the whole <b>210-minute</b> study with <b>no rebound</b> in that protocol <span class="r"><a class="refchip" href="#ref-12" data-ref="12" title="Valcavi R 1994">12</a></span>.</li>
+      <li>In a 69-man crossover, the nadir and the rebound were predicted by different markers: sex hormone binding globulin for the nadir and basal secretion, adiponectin and visceral fat for the rebound peak and pulsatile escape <span class="r"><a class="refchip" href="#ref-40" data-ref="40" title="Iranmanesh A 2012">40</a></span>.</li>
+    </ul>
+    <div class="callout warn">
+      <div class="callout-k">Read the effect sizes</div>
+      <p>Every R&sup2; in that 69-man study is <b>below 0.21</b>: 0.088 for the nadir, 0.182 for the rebound peak, 0.206 for pulsatile escape. These markers explain a small minority of the variance. They describe a population, and they do not predict an individual.</p>
+    </div>
+  </div>
+  <div>
+    <h3>The mechanistic candidates</h3>
+    <ul class="tight">
+      <li><b>Somatostatin.</b> The late GH rise after glucose survives a supramaximal GHRH stimulus, which is why the authors call it non-GHRH-dependent and attribute it to withdrawal of hypothalamic somatostatin <span class="r"><a class="refchip" href="#ref-9" data-ref="9" title="Valcavi R 1990">9</a></span>.</li>
+      <li><b>Ghrelin.</b> Carbohydrate suppresses acyl ghrelin fastest of the three macronutrients and is the only one followed by a rebound above pre-meal values in the next three hours <span class="r"><a class="refchip" href="#ref-37" data-ref="37" title="Foster-Schubert KE 2008">37</a> <a class="refchip" href="#ref-35" data-ref="35" title="Tannous dit El Khoury D 2006">35</a></span>.</li>
+      <li><b>Insulin.</b> Ghrelin correlates inversely with insulin across meals <span class="r"><a class="refchip" href="#ref-38" data-ref="38" title="Reynolds RC 2009">38</a> <a class="refchip" href="#ref-35" data-ref="35" title="Tannous dit El Khoury D 2006">35</a></span>.</li>
+      <li><b>Free fatty acids.</b> A lipid-heparin infusion blunts a stimulated GH response about as much as glucose does <span class="r"><a class="refchip" href="#ref-13" data-ref="13" title="Maccario M 1995">13</a></span>, so carbohydrate is not the only macronutrient that matters.</li>
+    </ul>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">16 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="glucose-ghrh" data-slide-index="16" data-title="Glucose before a GHRH challenge: the direction of the effect depends on the interval" data-original-skipped="false" data-notes="This figure is deliberately drawn as separate lanes rather than one line. The temptation to join these points into a smooth curve and read a fasting window off it is exactly the error the next slides are about. Also flag the correction: the DOI circulating for Valcavi 1994 is wrong, and the real one is in the bibliography."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">16 / Question 3</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Glucose before a GHRH challenge: the direction of the effect depends on the interval</h1>
+    <p class="claim">Glucose given 30 minutes before GHRH inhibits the response; given 3 to 3.5 hours before, it augments it. These are separate experiments, not one curve.</p>
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 508" role="img" aria-label="Glucose to GHRH challenge interval studies shown as separate protocol lanes"><rect width="1696" height="508" fill="#ffffff"/><text x="56" y="30" font-size="16" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">INTERVAL</text><text x="300" y="30" font-size="16" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">STUDY</text><text x="520" y="30" font-size="16" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">SUBJECTS</text><text x="790" y="30" font-size="16" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">PROTOCOL</text><text x="1190" y="30" font-size="16" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">RESULT</text><line x1="40" y1="46" x2="1656" y2="46" stroke="#111111" stroke-width="2.5"/><rect x="40" y="66" width="8" height="52" fill="#ff3300"/><text x="64" y="92" font-size="22" font-weight="800" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">30 min</text><text x="64" y="116" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">P < 0.01</text><text x="300" y="100" font-size="19" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Masuda 1985</text><text x="520" y="100" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">n = 6</text><text x="790" y="100" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">75 g glucose → GHRH 100 µg IV</text><text x="1190" y="100" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">23.70 ± 8.46 → 8.12 ± 1.12 ng/mL</text><line x1="40" y1="130" x2="1656" y2="130" stroke="#d8d8d8" stroke-width="1"/><rect x="40" y="138" width="8" height="52" fill="#ff3300"/><text x="64" y="164" font-size="22" font-weight="800" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">60 min</text><text x="64" y="188" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">P < 0.05</text><text x="300" y="172" font-size="19" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Davies 1984</text><text x="520" y="172" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">n = 6</text><text x="790" y="172" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">75 g glucose → hpGRF 10 µg IV</text><text x="1190" y="172" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">16.5 ± 1.7 → 6.7 ± 1.4 mU/L</text><line x1="40" y1="202" x2="1656" y2="202" stroke="#d8d8d8" stroke-width="1"/><rect x="40" y="210" width="8" height="52" fill="#b07500"/><text x="64" y="236" font-size="22" font-weight="800" fill="#b07500" text-anchor="start" letter-spacing="0" style="">30 / 60 / 120 min</text><text x="64" y="260" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">narrative</text><text x="300" y="244" font-size="19" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Valcavi 1994</text><text x="520" y="244" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">n = 10 adults, 10 children</text><text x="790" y="244" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">glucose → GHRH 1 µg/kg IV</text><text x="1190" y="244" font-size="19" font-weight="600" fill="#b07500" text-anchor="start" letter-spacing="0" style="">inhibited / unchanged / augmented</text><line x1="40" y1="274" x2="1656" y2="274" stroke="#d8d8d8" stroke-width="1"/><rect x="40" y="282" width="8" height="52" fill="#1f7a4d"/><text x="64" y="308" font-size="22" font-weight="800" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">180 min</text><text x="64" y="332" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">narrative</text><text x="300" y="316" font-size="19" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Valcavi 1994</text><text x="520" y="316" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">n = 8 adults, 8 children</text><text x="790" y="316" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">glucose → GHRH 1 µg/kg IV</text><text x="1190" y="316" font-size="19" font-weight="600" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">adults greatly enhanced; children unchanged</text><line x1="40" y1="346" x2="1656" y2="346" stroke="#d8d8d8" stroke-width="1"/><rect x="40" y="354" width="8" height="52" fill="#1f7a4d"/><text x="64" y="380" font-size="22" font-weight="800" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">3.5 h</text><text x="64" y="404" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">P < 0.02</text><text x="300" y="388" font-size="19" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Valcavi 1990</text><text x="520" y="388" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">n = 8</text><text x="790" y="388" font-size="18" font-weight="400" fill="#111111" text-anchor="start" letter-spacing="0" style="">100 g glucose → GHRH 50 µg + 100 µg/h</text><text x="1190" y="388" font-size="19" font-weight="600" fill="#1f7a4d" text-anchor="start" letter-spacing="0" style="">55.2 ± 20.4 → 133.4 ± 29.6 mU/L</text><line x1="40" y1="418" x2="1656" y2="418" stroke="#d8d8d8" stroke-width="1"/><text x="40" y="456" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">Different subjects, glucose loads, GHRH doses and assay units in every lane. These points cannot be joined into one curve, and no fasting window can be read off them.</text></svg>
+</div>
+<p class="fine">Each lane is a separate experiment with its own subjects, glucose load, GHRH dose and assay units. They cannot be joined into a single dose-response curve, and the 60 and 120 minute points come from sub-studies of 8&ndash;10 subjects each within Valcavi 1994 <span class="r"><a class="refchip" href="#ref-12" data-ref="12" title="Valcavi R 1994">12</a></span>.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">17 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="rebound" data-slide-index="17" data-title="The late augmentation is real, and it is not about the receptor" data-original-skipped="false" data-notes="The augmentation at 3.5 hours is the single finding most often cited to justify a fasting protocol. The paper itself says the mechanism is not the GHRH receptor, and the stimulus used bears no resemblance to a subcutaneous injection."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">17 / Question 3</div>
+    <div class="rule"></div>
+    <h1 class="sl small">The late augmentation is real, and it is not about the receptor</h1>
+    <p class="claim">Glucose 3.5 hours before a supramaximal GHRH stimulus more than doubled the GH peak, and the authors attribute it to somatostatin withdrawal.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <h3>Valcavi 1990, 8 subjects <span class="r"><a class="refchip" href="#ref-9" data-ref="9" title="Valcavi R 1990">9</a></span></h3>
+    <ul class="tight">
+      <li>100 g oral glucose, then GHRH as a 50 &micro;g bolus followed by 100 &micro;g/h for 3 h, starting 3.5 h after the glucose.</li>
+      <li>GH peak rose from <b>55.2 &plusmn; 20.4</b> to <b>133.4 &plusmn; 29.6</b> mU/L (P &lt; 0.02).</li>
+      <li>Conclusion in the paper: the late GH rise after glucose "occurs via a non-GHRH-dependent mechanism", consistent with reduced hypothalamic somatostatin release.</li>
+    </ul>
+    <h3>And in adults at 180 minutes <span class="r"><a class="refchip" href="#ref-12" data-ref="12" title="Valcavi R 1994">12</a></span></h3>
+    <ul class="tight">
+      <li>Glucose given 180 min before GHRH <b>greatly enhanced</b> the response in adults.</li>
+      <li>In children the same manoeuvre left the response <b>unchanged</b>.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="callout">
+      <div class="callout-k">What this does and does not license</div>
+      <p><b>Does:</b> there is a window, several hours after a carbohydrate load, in which a GHRH stimulus produces more GH than it does in the fasted state.</p>
+      <p><b>Does not:</b> the stimulus here was a supramaximal bolus-plus-infusion in eight people, the effect is attributed to a hypothalamic mechanism rather than to the GHRH receptor, the direction reverses with interval and with age, and <b>no such experiment has been done with modified GRF(1-29) or ipamorelin at all</b>.</p>
+    </div>
+    <p class="fine">A GHS may not even be subject to the same constraint: an oral glucose load almost abolished a GHRH response while only blunting a hexarelin response in the same six men. That contrast is the next slide.</p>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">18 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="ghs-glucose" data-slide-index="18" data-title="A GHS is only partly subject to the glucose effect" data-original-skipped="false" data-notes="This is the practically most useful finding in the carbohydrate half of the review, and it cuts against the strict-fasting advice that circulates. If the GHS arm of a stack is relatively glucose-resistant, the rationale for fasting rests mainly on the GHRH-analogue arm. Note that the absolute numbers also show the GHS releasing roughly three times more GH than GHRH in these men."><div class="badge b-dh">Direct human evidence</div>
+  <div class="pad">
+    <div class="kicker">18 / Question 3</div>
+    <div class="rule"></div>
+    <h1 class="sl">A GHS is only partly subject to the glucose effect</h1>
+    <p class="claim">In the same six men, an oral glucose load almost abolished the GH response to GHRH but only blunted the response to a GHS.</p>
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <div class="figwrap small-fig">
+<svg viewBox="0 0 800 430" role="img" aria-label="Peak growth hormone after GHRH and after hexarelin, with and without an oral glucose load"><rect width="800" height="430" fill="#ffffff"/><line x1="110" y1="320" x2="756" y2="320" stroke="#d8d8d8" stroke-width="1"/><text x="98" y="326" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">0</text><line x1="110" y1="246.667" x2="756" y2="246.667" stroke="#d8d8d8" stroke-width="1"/><text x="98" y="252.667" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">20</text><line x1="110" y1="173.333" x2="756" y2="173.333" stroke="#d8d8d8" stroke-width="1"/><text x="98" y="179.333" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">40</text><line x1="110" y1="100" x2="756" y2="100" stroke="#d8d8d8" stroke-width="1"/><text x="98" y="106" font-size="17" font-weight="500" fill="#6b6b6b" text-anchor="end" letter-spacing="0" style="">60</text><line x1="110" y1="320" x2="756" y2="320" stroke="#111111" stroke-width="2"/><text x="98" y="40" font-size="18" font-weight="700" fill="#111111" text-anchor="end" letter-spacing="0" style="">peak GH, µg/L</text><rect x="140" y="247.4" width="104" height="72.6" fill="#111111"/><line x1="192" y1="256.2" x2="192" y2="238.6" stroke="#111111" stroke-width="2"/><text x="192" y="226.6" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">19.8</text><text x="192" y="346" font-size="15" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">alone</text><rect x="270" y="299.467" width="104" height="20.5333" fill="#ff3300"/><line x1="322" y1="302.767" x2="322" y2="296.167" stroke="#111111" stroke-width="2"/><text x="322" y="284.167" font-size="19" font-weight="800" fill="#ff3300" text-anchor="middle" letter-spacing="0" style="">5.6</text><text x="322" y="346" font-size="15" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">after 100 g glucose</text><text x="257" y="374" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">GHRH 2 µg/kg</text><text x="257" y="398" font-size="20" font-weight="800" fill="#ff3300" text-anchor="middle" letter-spacing="0" style="">−72%</text><rect x="488" y="90.4667" width="104" height="229.533" fill="#111111"/><line x1="540" y1="119.8" x2="540" y2="61.1333" stroke="#111111" stroke-width="2"/><text x="540" y="49.1333" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">62.6</text><text x="540" y="346" font-size="15" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">alone</text><rect x="618" y="179.2" width="104" height="140.8" fill="#ff3300"/><line x1="670" y1="208.167" x2="670" y2="150.233" stroke="#111111" stroke-width="2"/><text x="670" y="138.233" font-size="19" font-weight="800" fill="#ff3300" text-anchor="middle" letter-spacing="0" style="">38.4</text><text x="670" y="346" font-size="15" font-weight="500" fill="#6b6b6b" text-anchor="middle" letter-spacing="0" style="">after 100 g glucose</text><text x="605" y="374" font-size="19" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0" style="">Hexarelin 2 µg/kg</text><text x="605" y="398" font-size="20" font-weight="800" fill="#ff3300" text-anchor="middle" letter-spacing="0" style="">−39%</text><text x="110" y="416" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">Mean ± SEM, same 6 men, IV challenges [Maccario 1995]. GHRH P < 0.01; hexarelin P < 0.05.</text></svg>
+    </div>
+  </div>
+  <div>
+    <h3>Maccario 1995, 6 men <span class="r"><a class="refchip" href="#ref-13" data-ref="13" title="Maccario M 1995">13</a></span></h3>
+    <ul class="tight">
+      <li>Hexarelin 2 &micro;g/kg IV gave a peak of <b>62.6 &plusmn; 8.0</b> &micro;g/L versus <b>19.8 &plusmn; 2.4</b> for GHRH 2 &micro;g/kg (P &lt; 0.01).</li>
+      <li>100 g oral glucose cut the GHRH peak to <b>5.6 &plusmn; 0.9</b> (P &lt; 0.01) &mdash; a 72% fall &mdash; but cut hexarelin only to <b>38.4 &plusmn; 7.9</b> (P &lt; 0.05), a 39% fall.</li>
+      <li>A lipid-heparin infusion did the same: GHRH to <b>4.9 &plusmn; 1.0</b>, hexarelin to <b>34.2 &plusmn; 4.5</b>.</li>
+      <li>In obesity, glucose failed to blunt the hexarelin response at all (20.0 &plusmn; 2.9 &rarr; 19.4 &plusmn; 2.7), although that response was already far lower than in lean men <span class="r"><a class="refchip" href="#ref-16" data-ref="16" title="Grottoli S 1996">16</a></span>.</li>
+    </ul>
+    <div class="callout warn">
+      <div class="callout-k">The honest extension</div>
+      <p>Hexarelin is a GHSR agonist and so is ipamorelin, so this is the most relevant human evidence available. It is still a <b>different molecule</b>, given <b>intravenously</b>, in <b>six men</b>, at <b>one interval</b>. No equivalent experiment exists for ipamorelin.</p>
+    </div>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">19 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="gi" data-slide-index="19" data-title="Glycaemic index: the chain of evidence breaks before it reaches GH" data-original-skipped="false" data-notes="Be precise about the negative result. Li 2004 had eight men, GH was a secondary measure, and the study was not powered for it. A null in eight people is weak evidence of no effect. That is the point: the evidence is not strong enough in either direction to support a glycaemic-index-based protocol, and the strongest single data point is a horse study."><div class="badge b-ih">Indirect human evidence</div>
+  <div class="pad">
+    <div class="kicker">19 / Question 4</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Glycaemic index: the chain of evidence breaks before it reaches GH</h1>
+    <p class="claim">Matched meals differing only in glycaemic index move glucose and insulin, do not move ghrelin, and in the only human study that measured it, did not move GH.</p>
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 300" role="img" aria-label="The chain of inference from glycaemic index to growth hormone, broken at the final link"><rect width="1696" height="300" fill="#ffffff"/><rect x="40" y="44" width="356" height="150" fill="#f2f2f0" stroke="#1f7a4d" stroke-width="3"/><text x="62" y="86" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Glycaemic index</text><text x="62" y="114" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">of the meal</text><text x="62" y="158" font-size="16" font-weight="800" fill="#1f7a4d" text-anchor="start" letter-spacing="0.1em" style="">ESTABLISHED</text><text x="62" y="182" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">matched meals differ</text><line x1="402" y1="119" x2="440" y2="119" stroke="#111111" stroke-width="3" marker-end="url(#ar)"/><rect x="446" y="44" width="356" height="150" fill="#f2f2f0" stroke="#1f7a4d" stroke-width="3"/><text x="468" y="86" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Glucose and</text><text x="468" y="114" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">insulin curves</text><text x="468" y="158" font-size="16" font-weight="800" fill="#1f7a4d" text-anchor="start" letter-spacing="0.1em" style="">ESTABLISHED</text><text x="468" y="182" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">P = 0.027 and P = 0.001</text><line x1="808" y1="119" x2="822" y2="119" stroke="#ff3300" stroke-width="3"/><line x1="828" y1="92" x2="814" y2="146" stroke="#ff3300" stroke-width="4"/><line x1="832" y1="119" x2="846" y2="119" stroke="#ff3300" stroke-width="3" marker-end="url(#arr)"/><rect x="852" y="44" width="356" height="150" fill="#ffffff" stroke="#ff3300" stroke-width="3"/><text x="874" y="86" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Circulating</text><text x="874" y="114" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">ghrelin</text><text x="874" y="158" font-size="16" font-weight="800" fill="#ff3300" text-anchor="start" letter-spacing="0.1em" style="">NOT ESTABLISHED</text><text x="874" y="182" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">did NOT differ by GI</text><line x1="1240" y1="92" x2="1226" y2="146" stroke="#ff3300" stroke-width="4"/><line x1="1214" y1="119" x2="1252" y2="119" stroke="#ff3300" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arr)"/><rect x="1258" y="44" width="356" height="150" fill="#ffffff" stroke="#ff3300" stroke-width="3"/><text x="1280" y="86" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">GH output after</text><text x="1280" y="114" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">a secretagogue</text><text x="1280" y="158" font-size="16" font-weight="800" fill="#ff3300" text-anchor="start" letter-spacing="0.1em" style="">NEVER TESTED</text><text x="1280" y="182" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">no human study</text><text x="40" y="244" font-size="19" font-weight="600" fill="#ff3300" text-anchor="start" letter-spacing="0" style="">Two broken links. Glycaemic index moves glucose and insulin but not ghrelin [Reynolds 2009], and the one human study to measure GH after GI-matched meals found no difference in 8 men [Li 2004].</text><text x="40" y="276" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">The only study in any species tying meal glycaemic response to GH secretory timing is in weanling horses [Gray 2013].</text></svg>
+</div>
+<p class="fine">In 12 subjects on four meals matched for macronutrients and fibre, high GI raised glucose (P = 0.027) and insulin (P = 0.001) incremental AUC, while ghrelin <b>did not differ between diets</b> despite correlating inversely with insulin (r = &minus;0.48, P = 0.007) <span class="r"><a class="refchip" href="#ref-38" data-ref="38" title="Reynolds RC 2009">38</a></span>. In 8 men given isocaloric meals of GI 77 versus GI 37 three hours before exercise, leukocytes and glucose differed but <b>growth hormone did not</b> <span class="r"><a class="refchip" href="#ref-31" data-ref="31" title="Li TL 2004">31</a></span>. The only study in any species linking meal glycaemic response to GH secretory timing is in Quarter Horse weanlings <span class="r"><a class="refchip" href="#ref-41" data-ref="41" title="Gray SM 2013">41</a></span>.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">20 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="cannot" data-slide-index="20" data-title="What cannot be inferred" data-original-skipped="false" data-notes="This is the slide people photograph. Each row pairs a claim they will have heard with the specific reason the evidence does not reach it. Note that two rows cut against caution as well as for it: the GHS glucose resistance and the Klinger dissociation both argue that some common worries are overstated."><div class="badge b-sy">Synthesis</div>
+  <div class="pad">
+    <div class="kicker">20 / Interpretation</div>
+    <div class="rule"></div>
+    <h1 class="sl">What cannot be inferred</h1>
+    
+    <div class="content">
+<table class="grid">
+<thead><tr><th style="width:38%">Commonly asserted</th><th>What the evidence actually supports</th></tr></thead>
+<tbody>
+<tr><td>"Modified GRF(1-29) raises GH for X hours"</td><td>No human pharmacokinetic or GH time-course study of this molecule exists. The figures in circulation come from CJC-1295 <b>with</b> DAC, whose multi-day action depends on a covalent albumin bond this molecule does not have <span class="r"><a class="refchip" href="#ref-32" data-ref="32" title="Jette L 2005">32</a> <a class="refchip" href="#ref-36" data-ref="36" title="Teichman SL 2006">36</a></span>.</td></tr>
+<tr><td>"The receptor needs N hours to recover, so space doses N hours apart"</td><td>Recovery intervals of 2&ndash;5 minutes, 6 hours and 24 hours all exist in the literature, and every one of them is from a cell model <span class="r"><a class="refchip" href="#ref-29" data-ref="29" title="Orkin RD 2003">29</a> <a class="refchip" href="#ref-30" data-ref="30" title="Camina JP 2004">30</a> <a class="refchip" href="#ref-4" data-ref="4" title="Bilezikjian LM 1986">4</a></span>. No human recovery interval has been measured for either compound.</td></tr>
+<tr><td>"Fast for N hours before injecting, because glucose blunts GH"</td><td>Glucose blunts a <b>GHRH</b> challenge strongly and a <b>GHS</b> challenge only partly <span class="r"><a class="refchip" href="#ref-13" data-ref="13" title="Maccario M 1995">13</a></span>; the direction reverses between 30 minutes and 3 hours <span class="r"><a class="refchip" href="#ref-12" data-ref="12" title="Valcavi R 1994">12</a></span>; a lipid load does much the same as glucose <span class="r"><a class="refchip" href="#ref-13" data-ref="13" title="Maccario M 1995">13</a></span>; and none of it was tested with these compounds.</td></tr>
+<tr><td>"Use low-GI carbohydrate to protect the GH response"</td><td>No human study links glycaemic index to GH output after a secretagogue. The one human study measuring GH after GI-matched meals found no difference, in eight men <span class="r"><a class="refchip" href="#ref-31" data-ref="31" title="Li TL 2004">31</a> <a class="refchip" href="#ref-38" data-ref="38" title="Reynolds RC 2009">38</a></span>.</td></tr>
+<tr><td>"Ipamorelin doesn't desensitise"</td><td>This rests on 21 days in young female rats, read out as in vitro pituitary release <span class="r"><a class="refchip" href="#ref-26" data-ref="26" title="Jimenez-Reina L 2002">26</a></span>, and on a 15-day rat study where the homologous re-challenge response did fall slightly (P &lt; 0.03) <span class="r"><a class="refchip" href="#ref-24" data-ref="24" title="Johansen PB 1999">24</a></span>. There is no repeated-dose human measurement.</td></tr>
+<tr><td>"A blunted GH test means the drug stopped working"</td><td>In the one dataset with both, the provocative response halved while growth velocity rose <span class="r"><a class="refchip" href="#ref-17" data-ref="17" title="Klinger B 1996">17</a></span>.</td></tr>
+</tbody></table>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">21 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="inventory" data-slide-index="21" data-title="What the 44 records actually cover" data-original-skipped="false" data-notes="The columns to dwell on are the two compounds the review is named after. Modified GRF(1-29) without DAC has only analytical-chemistry records, nothing pharmacological. Ipamorelin has two human studies, neither of which measured repeated-dose GH response."><div class="badge b-sy">Synthesis</div>
+  <div class="pad">
+    <div class="kicker">21 / Inventory</div>
+    <div class="rule"></div>
+    <h1 class="sl">What the 44 records actually cover</h1>
+    
+    <div class="content">
+<div class="figwrap">
+<svg viewBox="0 0 1696 470" role="img" aria-label="Evidence inventory by level and coverage by compound"><rect width="1696" height="470" fill="#ffffff"/><text x="40" y="26" font-size="17" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">RECORDS BY EVIDENCE LEVEL  (n = 44)</text><rect x="40" y="42" width="881.455" height="64" fill="#111111"/><text x="56" y="82" font-size="26" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">24</text><rect x="921.455" y="42" width="110.182" height="64" fill="#4a4a4a"/><text x="937.455" y="82" font-size="26" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">3</text><rect x="1031.64" y="42" width="257.091" height="64" fill="#8a8a8a"/><text x="1047.64" y="82" font-size="26" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="0" style="">7</text><rect x="1288.73" y="42" width="257.091" height="64" fill="#b4b4b4"/><text x="1304.73" y="82" font-size="26" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">7</text><rect x="1545.82" y="42" width="36.7273" height="64" fill="#d4d4d2"/><rect x="1582.55" y="42" width="73.4545" height="64" fill="#e6e6e4"/><text x="42" y="128" font-size="16" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Direct human</text><text x="923.455" y="128" font-size="16" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Indirect human</text><text x="1033.64" y="128" font-size="16" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Animal</text><text x="1290.73" y="128" font-size="16" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Cellular</text><text x="1547.82" y="128" font-size="16" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Review</text><text x="1584.55" y="128" font-size="16" font-weight="600" fill="#111111" text-anchor="start" letter-spacing="0" style="">Analytical chemistry</text><text x="40" y="194" font-size="17" font-weight="800" fill="#6b6b6b" text-anchor="start" letter-spacing="0.12em" style="">HUMAN PHARMACOLOGICAL COVERAGE BY COMPOUND</text><rect x="40" y="214" width="8" height="52" fill="#1f7a4d"/><text x="64" y="248" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">CJC-1295 WITH DAC</text><text x="700" y="248" font-size="19" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">2 randomised trials; PK, GH, IGF-1, pulsatility</text><rect x="40" y="276" width="8" height="52" fill="#1f7a4d"/><text x="64" y="310" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Hexarelin / GHRP-6 / ghrelin</text><text x="700" y="310" font-size="19" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">acute, repeated-dose and glucose-interaction studies in humans</text><rect x="40" y="338" width="8" height="52" fill="#b07500"/><text x="64" y="372" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Ipamorelin</text><text x="700" y="372" font-size="19" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">1 single-dose PK/PD study; 1 negative phase 2 trial</text><rect x="40" y="400" width="8" height="52" fill="#ff3300"/><text x="64" y="434" font-size="22" font-weight="800" fill="#111111" text-anchor="start" letter-spacing="0" style="">Modified GRF(1-29) without DAC</text><text x="700" y="434" font-size="19" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">none — only analytical identification of seized product</text><text x="40" y="496" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="start" letter-spacing="0" style="">Three of the 44 records have free full text. Everything else is paywalled; every route to a copy is listed in docs/reading-list.md.</text></svg>
+</div>
+<p class="fine">Forty-four records, all verified against their published abstracts on 16 December 2026. Rahim 1998 appears as two records (the main paper and its supplement report of the same 12 subjects) and is counted once in any statement about study numbers. Full text is freely available for only three.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">22 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="gaps" data-slide-index="22" data-title="The five questions nobody has answered" data-original-skipped="false" data-notes="The study proposal is deliberately specific about measuring both the surrogate and the clinical outcome, because the Klinger and MK-677 experience shows those can diverge. Note that the design answers the tolerance question, not an efficacy question."><div class="badge b-sy">Synthesis</div>
+  <div class="pad">
+    <div class="kicker">22 / Gaps</div>
+    <div class="rule"></div>
+    <h1 class="sl">The five questions nobody has answered</h1>
+    
+    <div class="content">
+<div class="cols-2">
+  <div>
+    <ol class="qlist">
+      <li><b>Human pharmacokinetics of modified GRF(1-29) without DAC.</b> Plasma concentration, half-life and GH time course after a single subcutaneous dose. Nothing published.</li>
+      <li><b>Repeated-dose GH response to ipamorelin in people.</b> The acute response re-measured after weeks of dosing. The phase 2 trial dosed twice daily for up to 7 days but did not report a GH time course <span class="r"><a class="refchip" href="#ref-42" data-ref="42" title="Beck DE 2014">42</a></span>.</li>
+      <li><b>Does a GHS response fatigue the way hexarelin's does?</b> Hexarelin fell about 45% over 16 weeks <span class="r"><a class="refchip" href="#ref-20" data-ref="20" title="Rahim A 1998">20</a></span>. Ipamorelin is a different pentapeptide with a cleaner selectivity profile <span class="r"><a class="refchip" href="#ref-22" data-ref="22" title="Raun K 1998">22</a></span>; whether it behaves the same is unknown.</li>
+      <li><b>Carbohydrate interval for a subcutaneous GHS.</b> All of the glucose work used intravenous challenges at one or two intervals.</li>
+      <li><b>Anything connecting glycaemic index to GH in humans.</b> One null secondary outcome in eight men <span class="r"><a class="refchip" href="#ref-31" data-ref="31" title="Li TL 2004">31</a></span> is the entire direct evidence base.</li>
+    </ol>
+  </div>
+  <div>
+    <div class="callout">
+      <div class="callout-k">A study that would settle question 3</div>
+      <p>Randomised crossover in healthy adults. Fixed subcutaneous dose of a GHSR agonist. Frequent GH sampling, acute response measured at baseline, then weekly for 12 weeks of daily dosing, then four weeks after stopping. Co-primary outcomes: peak GH and GH AUC. IGF-1 and body composition as secondary outcomes, because the surrogate has failed before in this class.</p>
+      <p class="fine">That is a study design, not a treatment protocol, and it would need an IND, an IRB and a sponsor. It is written here because naming the missing experiment is more useful than restating the gap.</p>
+    </div>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">23 / 26</span></div>
+</section>
+<section class="slide dense" data-slide-id="corrections" data-slide-index="23" data-title="What checking the source leads changed" data-original-skipped="false" data-notes="Showing the corrections is part of the method. Two matter most: the Valcavi DOI was wrong, and the second contemporary DOI turned out to be an acromegaly nutrition review with nothing to do with secretagogues. If this had been written without checking, both errors would have shipped."><div class="badge b-df">Method</div>
+  <div class="pad">
+    <div class="kicker">23 / Verification</div>
+    <div class="rule"></div>
+    <h1 class="sl">What checking the source leads changed</h1>
+    <p class="claim">Seven of the leads this review started from needed correction before anything could be cited.</p>
+    <div class="content">
+<table class="grid small">
+<thead><tr><th style="width:26%">Lead as received</th><th style="width:48%">What checking found</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><b>PMID 7962288 cited with DOI 10.1210/jcem.79.4.1152</b></td><td>Wrong DOI. The paper is real (Valcavi 1994) but its registered DOI is 10.1210/jcem.79.4.7962288. The 1152 form is the first page number, not a DOI.</td><td>Corrected in references.bib and on the slides.</td></tr><tr><td><b>DOI 10.1210/jendso/bvaf195 listed as contemporary literature on this topic</b></td><td>The DOI resolves, but to Milioto et al, &#x27;Impact of Nutrition on Somatotroph Axis: A Potential Role in Acromegaly and Its Cardiovascular Risk?&#x27;, J Endocr Soc, published 2025-11-28. It is a narrative review about diet and the GH/IGF-1 axis in acromegaly. It is not about GH secretagogues, desensitisation or dosing.</td><td>Excluded as off-topic. Not cited on any slide.</td></tr><tr><td><b>PMID 3091629 described as showing &#x27;day/night and serial response differences&#x27;</b></td><td>Confirmed, with an important qualifier the lead omitted: the day-versus-night GH area response did not differ (6095 vs 6506 ng/min/mL, NS). What differed was the response to individual successive pulses.</td><td>Slide states both results.</td></tr><tr><td><b>PMID 14576181 as evidence about ipamorelin washout</b></td><td>The paper studies ghrelin at a transfected GHSR-1a in a cell line. The 360 min figure is recovery of surface binding in that model. It is not an ipamorelin washout time and not a human measurement.</td><td>Charted as cellular evidence only, with the restriction printed on the slide.</td></tr><tr><td><b>PMID 16352683 as CJC-1295 evidence</b></td><td>Confirmed, and it is the DAC-bearing compound. The 5.8-8.1 day half-life comes from covalent albumin binding, which modified GRF(1-29) without DAC does not have.</td><td>Labelled &#x27;WITH DAC&#x27; everywhere it appears.</td></tr><tr><td><b>&#x27;Rittmaster et al, ~1987&#x27; listed as an unidentified GHRH desensitisation source</b></td><td>Identified as Rittmaster RS, Loriaux DL, Merriam GR, Neuroendocrinology 1987;45(2):118-122, PMID 2883595, DOI 10.1159/000124713.</td><td>Added as a verified record.</td></tr><tr><td><b>eurjanat.com paper on chronic ipamorelin in rats</b></td><td>Real: Jimenez-Reina et al, Eur J Anat 2002;6(1):37-45. Young female rats, 21 days. It has no DOI and no PubMed record. A companion paper in Histol Histopathol (PMID 12168778) reports the somatotroph histology from the same model.</td><td>Both added, marked as animal evidence; the species and in vitro readout are stated.</td></tr><tr><td><b>DOI 10.3389/fendo.2026.1822475</b></td><td>Confirmed. Dominikowski et al, Front Endocrinol 2026;17:1822475, published 2026-06-18, CC BY, PMC13322892.</td><td>Cited as a review and linked to its free PDF.</td></tr>
+</tbody></table>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">24 / 26</span></div>
+</section>
+<section class="slide" data-slide-id="takehome" data-slide-index="24" data-title="Five things to leave with" data-original-skipped="false" data-notes="Close on the asymmetry between how confident the practical advice sounds and how thin the evidence under it is. The right conclusion is not that these compounds do nothing; it is that the specific quantitative claims made for them are not supported by studies of them."><div class="badge b-sy">Synthesis</div>
+  <div class="pad">
+    <div class="kicker">24 / Conclusions</div>
+    <div class="rule"></div>
+    <h1 class="sl">Five things to leave with</h1>
+    
+    <div class="content">
+<ol class="takehome">
+  <li><b>Modified GRF(1-29) without DAC has no human data.</b> Every number attached to it in practice comes from CJC-1295 with DAC, a molecule defined by an albumin bond this one does not have.</li>
+  <li><b>Ipamorelin's human evidence is one single-dose PK study and one negative phase 2 trial.</b> Neither measured whether the GH response changes with repeated dosing.</li>
+  <li><b>Receptor desensitisation is real, measured, and almost entirely in cells and in other drugs.</b> Minutes at the second messenger, hours for receptor number, about 45% over 16 weeks for twice-daily hexarelin in people &mdash; fully reversible within four weeks off.</li>
+  <li><b>A blunted provocative GH response is not a lost clinical effect.</b> In the one dataset containing both, they moved in opposite directions.</li>
+  <li><b>No carbohydrate or glycaemic-index dosing window can be asserted.</b> Glucose blunts a GHRH challenge far more than a GHS challenge, the direction reverses with interval and with age, free fatty acids do much the same as glucose, and nothing in this literature was tested with either compound.</li>
+</ol>
+<p class="fine">This deck is an academic evidence synthesis. It contains no dose, no interval, no injection timing, no reconstitution instruction and no sourcing information, and it is not medical advice. Neither compound is an approved drug for any performance or body-composition indication.</p>
+</div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">25 / 26</span></div>
+</section>
+<section class="slide biblio-slide" data-slide-id="biblio" data-slide-index="25" data-title="Bibliography" data-original-skipped="false" data-notes="Every entry links to its DOI and its PubMed record, and to a free full text where one exists. Only three of the 44 are freely available: Iranmanesh 2012 and Foster-Schubert 2008 in PubMed Central, and Dominikowski 2026 under CC BY. The reading list in docs/reading-list.md has the same links in a table.">
+  <div class="pad">
+    <div class="kicker">25 / References</div>
+    <div class="rule"></div>
+    <h1 class="sl small">Bibliography &mdash; 44 verified records</h1>
+    <div class="biblio"><div class="b" id="ref-1"><span class="n">1</span>Davies RR et al. Oral glucose inhibits growth hormone secretion induced by human pancreatic growth hormone releasing factor 1-44 in normal man. <i>Clin Endocrinol (Oxf)</i>. 1984;21(4):477-481. <span class="lk"><a href="https://doi.org/10.1111/j.1365-2265.1984.tb03235.x" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/6439436/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-2"><span class="n">2</span>Gelato MC et al. Growth hormone responses to continuous infusions of growth hormone-releasing hormone. <i>J Clin Endocrinol Metab</i>. 1985;61(2):223-228. <span class="lk"><a href="https://doi.org/10.1210/jcem-61-2-223" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/3924946/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-3"><span class="n">3</span>Masuda A et al. The effect of glucose on growth hormone (GH)-releasing hormone-mediated GH secretion in man. <i>J Clin Endocrinol Metab</i>. 1985;60(3):523-526. <span class="lk"><a href="https://doi.org/10.1210/jcem-60-3-523" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/3919046/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-4"><span class="n">4</span>Bilezikjian LM et al. Desensitization to growth hormone-releasing factor (GRF) is associated with down-regulation of GRF-binding sites. <i>Endocrinology</i>. 1986;118(5):2045-2052. <span class="lk"><a href="https://doi.org/10.1210/endo-118-5-2045" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/3009146/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-5"><span class="n">5</span>Hulse JA et al. The effect of pulsatile administration, continuous infusion, and diurnal variation on the growth hormone (GH) response to GH-releasing hormone in normal men. <i>J Clin Endocrinol Metab</i>. 1986;63(4):872-878. <span class="lk"><a href="https://doi.org/10.1210/jcem-63-4-872" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/3091629/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-6"><span class="n">6</span>Vance ML et al. Dual effects of growth hormone (GH)-releasing hormone infusion in normal men: somatotroph desensitization and increase in releasable GH. <i>J Clin Endocrinol Metab</i>. 1986;62(3):591-594. <span class="lk"><a href="https://doi.org/10.1210/jcem-62-3-591" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/3080467/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-7"><span class="n">7</span>Rittmaster RS et al. Effect of continuous somatostatin and growth hormone-releasing hormone (GHRH) infusions on the subsequent growth hormone (GH) response to GHRH. Evidence for somatotroph desensitization independent of GH pool depletion. <i>Neuroendocrinology</i>. 1987;45(2):118-122. <span class="lk"><a href="https://doi.org/10.1159/000124713" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/2883595/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-8"><span class="n">8</span>Rivier J et al. Potent long-acting growth hormone releasing factor analogues. <i>Ann N Y Acad Sci</i>. 1988;527:44-50. <span class="lk"><a href="https://doi.org/10.1111/j.1749-6632.1988.tb26971.x" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/3133968/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-9"><span class="n">9</span>Valcavi R et al. Effect of oral glucose on the late growth hormone rise and growth hormone responses to GHRH in normal subjects. <i>Clin Endocrinol (Oxf)</i>. 1990;32(5):539-543. <span class="lk"><a href="https://doi.org/10.1111/j.1365-2265.1990.tb00895.x" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/2114240/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-10"><span class="n">10</span>Corpas E et al. Growth hormone (GH)-releasing hormone-(1-29) twice daily reverses the decreased GH and insulin-like growth factor-I levels in old men. <i>J Clin Endocrinol Metab</i>. 1992;75(2):530-535. <span class="lk"><a href="https://doi.org/10.1210/jcem.75.2.1379256" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/1379256/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-11"><span class="n">11</span>Jaffe CA et al. Effects of a prolonged growth hormone (GH)-releasing peptide infusion on pulsatile GH secretion in normal men. <i>J Clin Endocrinol Metab</i>. 1993;77(6):1641-1647. <span class="lk"><a href="https://doi.org/10.1210/jcem.77.6.7903313" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/7903313/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-12"><span class="n">12</span>Valcavi R et al. Effects of oral glucose administration on spontaneous and growth hormone (GH)-releasing hormone-stimulated GH release in children and adults. <i>J Clin Endocrinol Metab</i>. 1994;79(4):1152-1157. <span class="lk"><a href="https://doi.org/10.1210/jcem.79.4.7962288" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/7962288/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-13"><span class="n">13</span>Maccario M et al. Metabolic modulation of the growth hormone-releasing activity of hexarelin in man. <i>Metabolism</i>. 1995;44(1):134-138. <span class="lk"><a href="https://doi.org/10.1016/0026-0495(95)90300-3" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/7854159/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-14"><span class="n">14</span>Bowers CY et al. GHRP-2, GHRH and SRIF interrelationships during chronic administration of GHRP-2 to humans. <i>J Pediatr Endocrinol Metab</i>. 1996;9 Suppl 3:261-270. <span class="lk"><a href="https://pubmed.ncbi.nlm.nih.gov/8887169/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-15"><span class="n">15</span>Ghigo E et al. Short-term administration of intranasal or oral Hexarelin, a synthetic hexapeptide, does not desensitize the growth hormone responsiveness in human aging. <i>Eur J Endocrinol</i>. 1996;135(4):407-412. <span class="lk"><a href="https://doi.org/10.1530/eje.0.1350407" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/8921821/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-16"><span class="n">16</span>Grottoli S et al. Somatotrope responsiveness to Hexarelin, a synthetic hexapeptide, is refractory to the inhibitory effect of glucose in obesity. <i>Eur J Endocrinol</i>. 1996;135(6):678-682. <span class="lk"><a href="https://doi.org/10.1530/eje.0.1350678" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/9025712/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-17"><span class="n">17</span>Klinger B et al. Desensitization from long-term intranasal treatment with hexarelin does not interfere with the biological effects of this growth hormone-releasing peptide in short children. <i>Eur J Endocrinol</i>. 1996;134(6):716-719. <span class="lk"><a href="https://doi.org/10.1530/eje.0.1340716" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/8766941/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-18"><span class="n">18</span>Aleppo G et al. Homologous down-regulation of growth hormone-releasing hormone receptor messenger ribonucleic acid levels. <i>Endocrinology</i>. 1997;138(3):1058-1065. <span class="lk"><a href="https://doi.org/10.1210/endo.138.3.5029" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/9048609/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-19"><span class="n">19</span>Khorram O et al. Endocrine and metabolic effects of long-term administration of [Nle27]growth hormone-releasing hormone-(1-29)-NH2 in age-advanced men and women. <i>J Clin Endocrinol Metab</i>. 1997;82(5):1472-1479. <span class="lk"><a href="https://doi.org/10.1210/jcem.82.5.3943" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/9141536/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-20"><span class="n">20</span>Rahim A et al. Growth hormone status during long-term hexarelin therapy. <i>J Clin Endocrinol Metab</i>. 1998;83(5):1644-1649. <span class="lk"><a href="https://doi.org/10.1210/jcem.83.5.4812" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/9589671/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-21"><span class="n">21</span>Rahim A et al. Does desensitization to hexarelin occur?. <i>Growth Horm IGF Res</i>. 1998;8 Suppl B:141-143. <span class="lk"><a href="https://doi.org/10.1016/s1096-6374(98)80039-7" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/10990150/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-22"><span class="n">22</span>Raun K et al. Ipamorelin, the first selective growth hormone secretagogue. <i>Eur J Endocrinol</i>. 1998;139(5):552-561. <span class="lk"><a href="https://doi.org/10.1530/eje.0.1390552" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/9849822/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-23"><span class="n">23</span>Gobburu JV et al. Pharmacokinetic-pharmacodynamic modeling of ipamorelin, a growth hormone releasing peptide, in human volunteers. <i>Pharm Res</i>. 1999;16(9):1412-1416. <span class="lk"><a href="https://doi.org/10.1023/a:1018955126402" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/10496658/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-24"><span class="n">24</span>Johansen PB et al. Ipamorelin, a new growth-hormone-releasing peptide, induces longitudinal bone growth in rats. <i>Growth Horm IGF Res</i>. 1999;9(2):106-113. <span class="lk"><a href="https://doi.org/10.1054/ghir.1999.9998" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/10373343/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-25"><span class="n">25</span>Hansen BS et al. The growth hormone-releasing hormone receptor: desensitisation following short-term agonist exposure. <i>Pharmacol Toxicol</i>. 2001;88(2):81-88. <span class="lk"><a href="https://doi.org/10.1034/j.1600-0773.2001.d01-87.x" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/11169166/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-26"><span class="n">26</span>Jimenez-Reina L et al. Chronic in vivo Ipamorelin treatment stimulates body weight gain and growth hormone (GH) release in vitro in young female rats. <i>Eur J Anat</i>. 2002;6(1):37-45. <span class="oa">free</span> <span class="lk"><a href="https://eurjanat.com/v1/journal/paper.php?id=02010037" target="_blank" rel="noopener">free HTML</a></span></div><div class="b" id="ref-27"><span class="n">27</span>Jimenez-Reina L et al. Influence of chronic treatment with the growth hormone secretagogue Ipamorelin, in young female rats: somatotroph response in vitro. <i>Histol Histopathol</i>. 2002;17(3):707-714. <span class="lk"><a href="https://doi.org/10.14670/HH-17.707" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/12168778/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-28"><span class="n">28</span>Micic D et al. Ghrelin-induced GH secretion in normal subjects is partially resistant to homologous desensitization by GH-releasing peptide-6. <i>Eur J Endocrinol</i>. 2002;147(6):761-766. <span class="lk"><a href="https://doi.org/10.1530/eje.0.1470761" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/12457451/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-29"><span class="n">29</span>Orkin RD et al. Rapid desensitisation of the GH secretagogue (ghrelin) receptor to hexarelin in vitro. <i>J Endocrinol Invest</i>. 2003;26(8):743-747. <span class="lk"><a href="https://doi.org/10.1007/BF03347357" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/14669829/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-30"><span class="n">30</span>Camina JP et al. Desensitization and endocytosis mechanisms of ghrelin-activated growth hormone secretagogue receptor 1a. <i>Endocrinology</i>. 2004;145(2):930-940. <span class="lk"><a href="https://doi.org/10.1210/en.2003-0974" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/14576181/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-31"><span class="n">31</span>Li TL et al. The effects of pre-exercise high carbohydrate meals with different glycemic indices on blood leukocyte redistribution, IL-6, and hormonal responses during a subsequent prolonged exercise. <i>Int J Sport Nutr Exerc Metab</i>. 2004;14(6):647-656. <span class="lk"><a href="https://doi.org/10.1123/ijsnem.14.6.647" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/15657470/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-32"><span class="n">32</span>Jette L et al. Human growth hormone-releasing factor (hGRF)1-29-albumin bioconjugates activate the GRF receptor on the anterior pituitary in rats: identification of CJC-1295 as a long-lasting GRF analog. <i>Endocrinology</i>. 2005;146(7):3052-3058. <span class="lk"><a href="https://doi.org/10.1210/en.2004-1286" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/15817669/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-33"><span class="n">33</span>Veyrat-Durebex C et al. Internalization and trafficking of the human and rat growth hormone-releasing hormone receptor. <i>J Cell Physiol</i>. 2005;203(2):335-344. <span class="lk"><a href="https://doi.org/10.1002/jcp.20233" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/15499571/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-34"><span class="n">34</span>Ionescu M et al. Pulsatile secretion of growth hormone (GH) persists during continuous stimulation by CJC-1295, a long-acting GH-releasing hormone analog. <i>J Clin Endocrinol Metab</i>. 2006;91(12):4792-4797. <span class="lk"><a href="https://doi.org/10.1210/jc.2006-1702" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/17018654/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-35"><span class="n">35</span>Tannous dit El Khoury D et al. Variations in postprandial ghrelin status following ingestion of high-carbohydrate, high-fat, and high-protein meals in males. <i>Ann Nutr Metab</i>. 2006;50(3):260-269. <span class="lk"><a href="https://doi.org/10.1159/000091684" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/16508254/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-36"><span class="n">36</span>Teichman SL et al. Prolonged stimulation of growth hormone (GH) and insulin-like growth factor I secretion by CJC-1295, a long-acting analog of GH-releasing hormone, in healthy adults. <i>J Clin Endocrinol Metab</i>. 2006;91(3):799-805. <span class="oa">free</span> <span class="lk"><a href="https://zenodo.org/records/1083962" target="_blank" rel="noopener">author version</a> &middot; <a href="https://doi.org/10.1210/jc.2005-1536" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/16352683/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-37"><span class="n">37</span>Foster-Schubert KE et al. Acyl and total ghrelin are suppressed strongly by ingested proteins, weakly by lipids, and biphasically by carbohydrates. <i>J Clin Endocrinol Metab</i>. 2008;93(5):1971-1979. <span class="oa">free</span> <span class="lk"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2386677/" target="_blank" rel="noopener">free PDF</a> &middot; <a href="https://doi.org/10.1210/jc.2007-2289" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/18198223/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-38"><span class="n">38</span>Reynolds RC et al. Effect of the glycemic index of carbohydrates on day-long (10 h) profiles of plasma glucose, insulin, cholecystokinin and ghrelin. <i>Eur J Clin Nutr</i>. 2009;63(7):872-878. <span class="lk"><a href="https://doi.org/10.1038/ejcn.2008.52" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/18957972/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-39"><span class="n">39</span>Henninge J et al. Identification of CJC-1295, a growth-hormone-releasing peptide, in an unknown pharmaceutical preparation. <i>Drug Test Anal</i>. 2010;2(11-12):647-650. <span class="lk"><a href="https://doi.org/10.1002/dta.233" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/21204297/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-40"><span class="n">40</span>Iranmanesh A et al. Distinct metabolic surrogates predict basal and rebound GH secretion after glucose ingestion in men. <i>J Clin Endocrinol Metab</i>. 2012;97(6):2172-2179. <span class="oa">free</span> <span class="lk"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3387415/" target="_blank" rel="noopener">free PDF</a> &middot; <a href="https://doi.org/10.1210/jc.2011-3317" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/22472562/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-41"><span class="n">41</span>Gray SM et al. High glycemic and insulinemic responses to meals affect plasma growth hormone secretory characteristics in Quarter Horse weanlings. <i>Domest Anim Endocrinol</i>. 2013;44(4):165-175. <span class="lk"><a href="https://doi.org/10.1016/j.domaniend.2013.01.004" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/23433709/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-42"><span class="n">42</span>Beck DE et al. Prospective, randomized, controlled, proof-of-concept study of the Ghrelin mimetic ipamorelin for the management of postoperative ileus in bowel resection patients. <i>Int J Colorectal Dis</i>. 2014;29(12):1527-1534. <span class="lk"><a href="https://doi.org/10.1007/s00384-014-2030-8" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/25331030/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-43"><span class="n">43</span>Gajda PM et al. Glycine-modified growth hormone secretagogues identified in seized doping material. <i>Drug Test Anal</i>. 2019;11(2):350-354. <span class="lk"><a href="https://doi.org/10.1002/dta.2489" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/30136411/" target="_blank" rel="noopener">PubMed</a></span></div><div class="b" id="ref-44"><span class="n">44</span>Dominikowski A et al. The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration. <i>Front Endocrinol (Lausanne)</i>. 2026;17:1822475. <span class="oa">free</span> <span class="lk"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13322892/" target="_blank" rel="noopener">free PDF</a> &middot; <a href="https://doi.org/10.3389/fendo.2026.1822475" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/42395176/" target="_blank" rel="noopener">PubMed</a></span></div></div>
+  </div>
+  <div class="foot"><span>Receptor fatigue, carbohydrate and the GH secretagogues &middot; last search 16 December 2026</span><span class="sn">26 / 26</span></div>
+</section>
+  </div>
+</div>
+
+<div class="deck-controls" role="toolbar" aria-label="Presentation controls">
+  <button id="b-prev" aria-label="Previous slide">&larr;</button>
+  <span class="count"><input id="cnum" value="1" aria-label="Go to slide number"
+    inputmode="numeric"> / <span id="ctot">1</span></span>
+  <button id="b-next" aria-label="Next slide">&rarr;</button>
+  <button id="b-menu" aria-label="Slide manager">E</button>
+  <button id="b-notes" aria-label="Presenter notes">N</button>
+  <button id="b-help" aria-label="Keyboard help">?</button>
+</div>
+
+<div class="notes" id="notes" aria-live="polite">
+  <h4>Presenter notes</h4>
+  <div id="notes-body"></div>
+</div>
+
+<div class="overlay" id="menu" role="dialog" aria-label="Slide manager">
+  <div class="sheet">
+    <header>
+      <h2>Slides</h2>
+      <button id="m-all">All</button>
+      <button id="m-sel">Selection</button>
+      <button id="m-add">+ Slide</button>
+      <button id="m-save">Save</button>
+      <button id="m-reset">Reset</button>
+      <button id="m-close">Close</button>
+    </header>
+    <div class="rows" id="menu-rows"></div>
+  </div>
+</div>
+
+<div class="overlay" id="help" role="dialog" aria-label="Keyboard shortcuts">
+  <div class="help">
+    <h2>Keyboard</h2>
+    <dl><dt>→ ↓ Space</dt><dd>next slide</dd><dt>← ↑ Backspace</dt><dd>previous slide</dd><dt>Home / End</dt><dd>first / last slide</dd><dt>E</dt><dd>slide manager</dd><dt>F</dt><dd>fullscreen</dd><dt>N</dt><dd>presenter notes</dd><dt>?</dt><dd>this help</dd><dt>Esc</dt><dd>close overlays</dd><dt>swipe</dt><dd>next / previous on touch</dd></dl>
+    <p style="color:#888;margin:18px 0 0;font-size:13px">Menu changes are stored in this
+    browser only and are not shared with anyone else viewing the page.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var stage = document.getElementById('stage');
+  var viewport = document.getElementById('viewport');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var prefix = 'slides:' + (document.title || location.pathname);
+  var state = {
+    mode: 'all',                       // 'all' | 'custom'
+    visible: slides.map(function(){ return true; }),
+    titles: slides.map(function(s){ return s.getAttribute('data-title') || ''; }),
+    deleted: slides.map(function(){ return false; }),
+    userSlides: []
+  };
+  var cur = 0, dirty = false;
+
+  /* ---------- persistence ---------- */
+  function load(){
+    try{
+      var m = localStorage.getItem(prefix + ':visibility-mode');
+      if (m) state.mode = m;
+      var v = JSON.parse(localStorage.getItem(prefix + ':custom-visible-slides') || 'null');
+      if (v) slides.forEach(function(s, i){ if (typeof v[i] === 'boolean') state.visible[i] = v[i]; });
+      var t = JSON.parse(localStorage.getItem(prefix + ':custom-slide-titles') || 'null');
+      if (t) slides.forEach(function(s, i){ if (t[i]) state.titles[i] = t[i]; });
+      var d = JSON.parse(localStorage.getItem(prefix + ':deleted-slides') || 'null');
+      if (d) slides.forEach(function(s, i){ if (typeof d[i] === 'boolean') state.deleted[i] = d[i]; });
+      var u = JSON.parse(localStorage.getItem(prefix + ':user-text-slides') || 'null');
+      if (u && u.length) { state.userSlides = u; }
+    }catch(e){ /* a corrupt key must never stop the deck rendering */ }
+  }
+  function save(){
+    try{
+      localStorage.setItem(prefix + ':visibility-mode', state.mode);
+      localStorage.setItem(prefix + ':custom-visible-slides', JSON.stringify(state.visible));
+      localStorage.setItem(prefix + ':custom-slide-titles', JSON.stringify(state.titles));
+      localStorage.setItem(prefix + ':deleted-slides', JSON.stringify(state.deleted));
+      localStorage.setItem(prefix + ':user-text-slides', JSON.stringify(state.userSlides));
+      dirty = false; paintMenu();
+    }catch(e){ alert('This browser will not save menu changes (storage blocked).'); }
+  }
+  function reset(){
+    try{
+      ['visibility-mode','custom-visible-slides','custom-slide-titles','deleted-slides',
+       'user-text-slides'].forEach(function(k){ localStorage.removeItem(prefix + ':' + k); });
+    }catch(e){}
+    location.reload();
+  }
+
+  /* ---------- user text slides ---------- */
+  function renderUserSlides(){
+    Array.prototype.slice.call(document.querySelectorAll('.slide.user')).forEach(function(n){
+      n.parentNode.removeChild(n);
+    });
+    state.userSlides.forEach(function(u){
+      var sec = document.createElement('section');
+      sec.className = 'slide user';
+      sec.setAttribute('data-slide-id', u.id);
+      sec.setAttribute('data-title', u.title || 'Text slide');
+      sec.setAttribute('data-kind', 'text');
+      sec.setAttribute('data-original-skipped', 'false');
+      var d = document.createElement('div');
+      d.className = 'utext';
+      var t = document.createElement('div');
+      t.contentEditable = 'true';
+      t.style.cssText = 'position:absolute;left:' + u.x + '%;top:' + u.y + '%;' +
+        'transform:translate(-50%,-50%);font-size:' + u.size + 'px;color:' + u.color +
+        ';font-weight:300;max-width:80%;line-height:1.2;outline:none;';
+      t.textContent = u.text;
+      t.addEventListener('input', function(){ u.text = t.textContent; dirty = true; paintMenu(); });
+      d.appendChild(t); sec.appendChild(d);
+      var after = slides[Math.min(u.after, slides.length - 1)];
+      after.parentNode.insertBefore(sec, after.nextSibling);
+    });
+    slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  }
+  function addUserSlide(afterIdx){
+    var u = { id: 'user-' + Date.now(), after: afterIdx, text: 'New slide',
+              color: '#ffffff', x: 50, y: 50, size: 72, title: 'Text slide' };
+    state.userSlides.push(u);
+    dirty = true; rebuild(); go(afterIdx + 1);
+  }
+
+  /* ---------- order and visibility ---------- */
+  var order = [];
+  function rebuild(){
+    renderUserSlides();
+    var map = {};
+    slides.forEach(function(s, i){ map[i] = s; });
+    order = [];
+    slides.forEach(function(s, i){
+      var isUser = s.classList.contains('user');
+      var base = isUser ? -1 : baseIndex(s);
+      var del = isUser ? false : state.deleted[base];
+      var vis = isUser ? true : (state.mode === 'custom' ? state.visible[base] : true);
+      s.hidden = !!(del || !vis);
+      if (!s.hidden) order.push(s);
+    });
+    if (!order.length){ slides[0].hidden = false; order = [slides[0]]; }
+    if (cur >= order.length) cur = order.length - 1;
+    paint();
+  }
+  function baseIndex(s){ return parseInt(s.getAttribute('data-slide-index'), 10); }
+
+  function paint(){
+    order.forEach(function(s, i){ s.classList.toggle('active', i === cur); });
+    slides.forEach(function(s){ if (order.indexOf(s) < 0) s.classList.remove('active'); });
+    document.getElementById('cnum').value = String(cur + 1);
+    document.getElementById('ctot').textContent = String(order.length);
+    document.getElementById('prog').style.width =
+      (order.length > 1 ? (cur / (order.length - 1)) * 100 : 100) + '%';
+    var n = document.getElementById('notes-body');
+    var s = order[cur];
+    n.innerHTML = s ? (s.getAttribute('data-notes') || '<i>No notes for this slide.</i>') : '';
+    try{ history.replaceState(null, '', '#' + (cur + 1)); }catch(e){}
+  }
+  function go(i){
+    if (!order.length) return;
+    cur = Math.max(0, Math.min(order.length - 1, i));
+    paint();
+  }
+  function next(){ go(cur + 1); }
+  function prev(){ go(cur - 1); }
+
+  /* ---------- scale to fit ---------- */
+  function fit(){
+    var w = viewport.clientWidth, h = viewport.clientHeight;
+    var s = Math.min(w / 1920, h / 1080);
+    stage.style.transform = 'translate(' + ((w - 1920 * s) / 2) + 'px,' +
+      ((h - 1080 * s) / 2) + 'px) scale(' + s + ')';
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', function(){ setTimeout(fit, 150); });
+
+  /* ---------- keyboard ---------- */
+  function typing(e){
+    var t = e.target;
+    return t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' ||
+                 t.tagName === 'SELECT' || t.isContentEditable);
+  }
+  document.addEventListener('keydown', function(e){
+    if (typing(e)){
+      if (e.key === 'Escape') e.target.blur();
+      return;
+    }
+    switch(e.key){
+      case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ':
+        e.preventDefault(); next(); break;
+      case 'ArrowLeft': case 'ArrowUp': case 'PageUp': case 'Backspace':
+        e.preventDefault(); prev(); break;
+      case 'Home': e.preventDefault(); go(0); break;
+      case 'End': e.preventDefault(); go(order.length - 1); break;
+      case 'e': case 'E': e.preventDefault(); toggleMenu(); break;
+      case 'f': case 'F': e.preventDefault(); toggleFs(); break;
+      case 'n': case 'N': e.preventDefault(); toggleNotes(); break;
+      case '?': e.preventDefault(); toggleHelp(); break;
+      case 'Escape': closeAll(); break;
+    }
+  });
+
+  /* ---------- fullscreen ---------- */
+  function toggleFs(){
+    if (!document.fullscreenElement){
+      (document.documentElement.requestFullscreen || function(){}).call(document.documentElement);
+    } else { document.exitFullscreen(); }
+  }
+  document.addEventListener('fullscreenchange', function(){
+    document.body.classList.toggle('fs', !!document.fullscreenElement);
+    setTimeout(fit, 60);
+  });
+
+  /* ---------- touch ---------- */
+  var tx = 0, ty = 0, tt = 0;
+  viewport.addEventListener('touchstart', function(e){
+    if (e.touches.length !== 1) return;
+    tx = e.touches[0].clientX; ty = e.touches[0].clientY; tt = Date.now();
+  }, {passive:true});
+  viewport.addEventListener('touchend', function(e){
+    if (!e.changedTouches.length) return;
+    var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Date.now() - tt < 700 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4){
+      if (dx < 0) next(); else prev();
+    }
+  }, {passive:true});
+
+  /* ---------- menu ---------- */
+  var menu = document.getElementById('menu');
+  function toggleMenu(){ menu.classList.contains('open') ? menu.classList.remove('open') : openMenu(); }
+  function openMenu(){ closeAll(); paintMenu(); menu.classList.add('open'); }
+  function paintMenu(){
+    var rows = document.getElementById('menu-rows');
+    rows.innerHTML = '';
+    slides.forEach(function(s){
+      var isUser = s.classList.contains('user');
+      var bi = isUser ? -1 : baseIndex(s);
+      if (!isUser && state.deleted[bi]) return;
+      var row = document.createElement('div');
+      row.className = 'srow' + (order[cur] === s ? ' cur' : '');
+      var num = document.createElement('span');
+      num.className = 'num';
+      num.textContent = String(slides.indexOf(s) + 1);
+      row.appendChild(num);
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = isUser ? true : state.visible[bi];
+      cb.disabled = isUser;
+      /* Use click, not change: the row's own click handler repaints the menu,
+         which detaches this node before a 'change' event would be dispatched. */
+      cb.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (isUser){ cb.checked = true; return; }
+        var shown = state.visible.filter(function(v, i){ return v && !state.deleted[i]; }).length;
+        if (!cb.checked && shown <= 1){ cb.checked = true; return; }
+        state.visible[bi] = cb.checked; state.mode = 'custom'; dirty = true;
+        rebuild(); paintMenu();
+      });
+      row.appendChild(cb);
+      var ti = document.createElement('input');
+      ti.type = 'text';
+      ti.value = isUser ? (s.getAttribute('data-title') || '') : state.titles[bi];
+      ti.addEventListener('click', function(ev){ ev.stopPropagation(); });
+      ti.addEventListener('input', function(){
+        if (isUser){ s.setAttribute('data-title', ti.value); }
+        else { state.titles[bi] = ti.value; }
+        dirty = true; paintSaved();
+      });
+      row.appendChild(ti);
+      var kind = s.getAttribute('data-kind');
+      if (kind){
+        var tg = document.createElement('span'); tg.className = 'tag'; tg.textContent = kind;
+        row.appendChild(tg);
+      }
+      var del = document.createElement('button');
+      del.textContent = 'Delete';
+      del.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (order.length <= 1) return;
+        if (isUser){
+          state.userSlides = state.userSlides.filter(function(u){
+            return u.id !== s.getAttribute('data-slide-id'); });
+        } else { state.deleted[bi] = true; }
+        dirty = true; rebuild(); paintMenu();
+      });
+      row.appendChild(del);
+      row.addEventListener('click', function(){
+        var i = order.indexOf(s);
+        if (i >= 0) go(i);
+        paintMenu();
+      });
+      rows.appendChild(row);
+    });
+    document.getElementById('m-all').classList.toggle('on', state.mode === 'all');
+    document.getElementById('m-sel').classList.toggle('on', state.mode === 'custom');
+    paintSaved();
+  }
+  function paintSaved(){
+    var b = document.getElementById('m-save');
+    b.classList.toggle('on', !dirty);
+    b.textContent = dirty ? 'Save *' : 'Save';
+  }
+
+  /* ---------- overlays ---------- */
+  var helpEl = document.getElementById('help');
+  var notesEl = document.getElementById('notes');
+  function toggleHelp(){ helpEl.classList.contains('open') ? helpEl.classList.remove('open')
+                         : (closeAll(), helpEl.classList.add('open')); }
+  function toggleNotes(){ notesEl.classList.toggle('open'); }
+  function closeAll(){ menu.classList.remove('open'); helpEl.classList.remove('open'); }
+
+  /* ---------- wiring ---------- */
+  document.getElementById('b-prev').addEventListener('click', prev);
+  document.getElementById('b-next').addEventListener('click', next);
+  document.getElementById('b-menu').addEventListener('click', toggleMenu);
+  document.getElementById('b-notes').addEventListener('click', toggleNotes);
+  document.getElementById('b-help').addEventListener('click', toggleHelp);
+  document.getElementById('cnum').addEventListener('change', function(e){
+    var v = parseInt(e.target.value, 10);
+    if (!isNaN(v)) go(v - 1); else paint();
+  });
+  document.getElementById('m-all').addEventListener('click', function(){
+    state.mode = 'all'; dirty = true; rebuild(); paintMenu(); });
+  document.getElementById('m-sel').addEventListener('click', function(){
+    state.mode = 'custom'; dirty = true; rebuild(); paintMenu(); });
+  document.getElementById('m-save').addEventListener('click', save);
+  document.getElementById('m-add').addEventListener('click', function(){
+    addUserSlide(slides.indexOf(order[cur])); paintMenu(); });
+  document.getElementById('m-reset').addEventListener('click', function(){
+    if (confirm('Discard all local menu changes and reload the deck as published?')) reset(); });
+  document.getElementById('m-close').addEventListener('click', function(){ closeAll(); });
+  helpEl.addEventListener('click', function(e){ if (e.target === helpEl) closeAll(); });
+
+  /* reference chips jump to the bibliography slide */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a.refchip') : null;
+    if (!a) return;
+    e.preventDefault();
+    var bib = document.querySelector('.biblio-slide');
+    var i = order.indexOf(bib);
+    if (i >= 0){
+      go(i);
+      var t = bib.querySelector('#ref-' + a.getAttribute('data-ref'));
+      if (t){
+        t.style.background = '#fff0ec';
+        setTimeout(function(){ t.style.background = ''; }, 2200);
+      }
+    }
+  });
+
+  /* Read the deep link BEFORE rebuild(), which calls go() and rewrites the
+     hash to #1; reading it afterwards always yielded slide 1. */
+  var h = parseInt((location.hash || '').replace('#', ''), 10);
+  load(); rebuild(); fit();
+  if (!isNaN(h) && h >= 1) go(h - 1);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate deck, evidence table and reproducible build
+        env:
+          PYTHONIOENCODING: utf8
+        run: python scripts/validate.py
+
+      - name: Fail if the committed build is stale
+        run: |
+          if ! git diff --quiet; then
+            echo "The build output in the repository does not match the scripts."
+            echo "Run: python scripts/build_data.py && python scripts/build_deck.py"
+            git diff --stat
+            exit 1
+          fi
