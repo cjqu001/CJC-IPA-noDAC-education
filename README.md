@@ -17,6 +17,11 @@ runtime.
 
 ---
 
+## Presentations
+
+- **[Verified literature review](index.html)** — the existing 26-slide evidence review.
+- **[Original literature-review notes](original-notes.html)** — a separate 28-slide presentation of the pre-handoff conversation, with original study discussions in presenter notes. This is an archival recap, not a new verification; see the verified review and [corrections](docs/search-methods.md) for current conclusions.
+
 ## Open it
 
 **Desktop.** Download or clone the repository and double-click `index.html`.
