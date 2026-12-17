@@ -1,5 +1,12 @@
 # Receptor fatigue, carbohydrate and the GH secretagogues
 
+## Open the slides
+
+- **[Verified literature review — 26 slides](https://cjqu001.github.io/CJC-IPA-noDAC-education/)** ([HTML source](index.html))
+- **[Original literature-review notes — 28 slides](https://cjqu001.github.io/CJC-IPA-noDAC-education/original-notes.html)** ([HTML source](original-notes.html))
+
+The second deck archives the original conversation before the Claude Code handoff. For current findings, consult the verified review and [corrections](docs/search-methods.md).
+
 A verified literature review on **modified GRF(1-29)** (marketed as "CJC-1295
 without DAC") and **ipamorelin**, delivered as a single-file, zero-dependency
 16:9 HTML slide deck.
@@ -16,11 +23,6 @@ runtime.
 ![Title slide](assets/screenshot-title.png)
 
 ---
-
-## Presentations
-
-- **[Verified literature review](index.html)** — the existing 26-slide evidence review.
-- **[Original literature-review notes](original-notes.html)** — a separate 28-slide presentation of the pre-handoff conversation, with original study discussions in presenter notes. This is an archival recap, not a new verification; see the verified review and [corrections](docs/search-methods.md) for current conclusions.
 
 ## Open it
 
